@@ -28,10 +28,26 @@ CUTOFF_YEAR = 2026  # exclusive: series from this year on are full-fidelity
 # event's shared published slug (three series publish into one event page).
 KIND_SUFFIXES = ('-main-fleet', '-regatta-racing', '-regatta-coached', '-regatta')
 
+# Event-folder display labels (app ADR-011), pinned where title-casing the
+# URL segment would mangle or truncate the event's name. Segments absent here
+# derive correctly ('leinsters' -> 'Leinsters', 'sprint-series' ->
+# 'Sprint Series') and need no pin. Every series sharing an event folder
+# emits the same label — pins are re-asserted last-writer-wins per ingest.
+EVENT_LABELS = {
+    'ntw': 'National Training Week',
+    'trials': 'Optimist Trials',
+    'youth-nationals': 'Irish Sailing Youth Nationals',
+}
+
 
 def kebab(name: str) -> str:
     out = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
     return out or 'fleet'
+
+
+def humanize_segment(segment: str) -> str:
+    """The app's derived folder label (humanizeSlug): title-cased words."""
+    return ' '.join(w[:1].upper() + w[1:] for w in segment.split('-') if w)
 
 
 def published_slug(out: str) -> str:
@@ -162,10 +178,14 @@ def main() -> int:
                 'publishedSlug': year_slug,
                 'name': s['name'],
                 'source': 'sailwave',
-                # Initial in-app filing: one category per year.
-                'category': year_slug,
                 'fleets': fleets,
             }
+            # Pin the event folder's display label where derivation would
+            # mangle it (app ADR-011). Seasons derive from the year slugs, so
+            # no season pin — and no category: seasons carry the year axis.
+            label = EVENT_LABELS.get(event)
+            if label is not None and label != humanize_segment(event):
+                entry['folders'] = [{'path': event, 'label': label}]
             if s.get('venue'):
                 entry['venue'] = s['venue']
             if s.get('start'):
