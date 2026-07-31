@@ -39,6 +39,23 @@ EVENT_LABELS = {
     'youth-nationals': 'Irish Sailing Youth Nationals',
 }
 
+# Category = the event family, IODAI's natural grouping that persists across
+# years: it feeds the public picker's cross-season filter ("every Munsters")
+# and the in-app filing of the archived corpus. Trials covers both the IODAI
+# Optimist Trials and the Irish Sailing Youth Nationals that took over the
+# team-selection role.
+EVENT_CATEGORIES = {
+    'munsters': 'Munsters',
+    'ulsters': 'Ulsters',
+    'connachts': 'Connachts',
+    'leinsters': 'Leinsters',
+    'nationals': 'Nationals',
+    'ntw': 'NTW',
+    'trials': 'Trials',
+    'youth-nationals': 'Trials',
+    'sprint-series': 'Sprint Series',
+}
+
 
 def kebab(name: str) -> str:
     out = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
@@ -182,10 +199,13 @@ def main() -> int:
             }
             # Pin the event folder's display label where derivation would
             # mangle it (app ADR-011). Seasons derive from the year slugs, so
-            # no season pin — and no category: seasons carry the year axis.
+            # no season pin; category is the cross-year event family.
             label = EVENT_LABELS.get(event)
             if label is not None and label != humanize_segment(event):
                 entry['folders'] = [{'path': event, 'label': label}]
+            family = EVENT_CATEGORIES.get(event)
+            if family is not None:
+                entry['category'] = family
             if s.get('venue'):
                 entry['venue'] = s['venue']
             if s.get('start'):
