@@ -10,6 +10,11 @@ Coverage: Sprint Series, Ulsters (SLYC), Munsters (WHSC), Leinsters (HYC),
 Nationals (RCYC), Connachts (GBSC) and National Training Week (LRYC), plus the
 Irish Sailing Youth Nationals (an Irish Sailing event, not IODAI-run, whose
 Optimist results IODAI republishes — kept here as found).
+
+IODAI scored all of 2026 in Sailwave, so — like every earlier year — 2026 is
+ingested as published (ADR-010); see `emit_as_published_config.py`. The Sprint
+Series carries an `as_published` fleet list because its published pages don't
+map one-to-one onto the reconstruction's sources (see its entry).
 """
 from .helpers import (two_per_day, main_fleet, solo, combined,
                       IODAI, WHSC, SLYC, BYC, HYC, RCYC, GBSC, LRYC)
@@ -22,7 +27,8 @@ T = '2026/ntw/'
 SERIES = [
     # --- Sprint Series (NYC → MYC → MBSC), 12 races, Senior + Junior ----------
     # Published combined-fleet (all boats scored together). The reconstruction
-    # re-scores Senior and Junior as separate fleets (as 2025 was scored).
+    # re-scores Senior and Junior as separate fleets (as 2025 was scored); the
+    # as-published ingest shows the pages as IODAI published them (below).
     dict(
         out='iodai-sprint-series-2026', event_url='https://iodai.com/iodai-sprint-series-2026/',
         name='IODAI Sprint Series 2026',
@@ -36,6 +42,19 @@ SERIES = [
                       fleet_from_col=True, slot0=0)],
         fleet_order=['Senior', 'Junior'],
         date=lambda i: (['2026-02-07'] * 4 + ['2026-03-07'] * 4 + ['2026-03-28'] * 4)[i],
+        # As published: the event page links the combined Overall standing and
+        # Seniors / Juniors pages, which are filtered views of that one scoring
+        # (the Juniors' "1st" carries combined points). The Overall standing is
+        # the scoring pool, so it is structural and the two views are carried
+        # display-only (app ADR-010 §6b) — every table IODAI linked, each
+        # sailor one competitor with one place.
+        as_published=[
+            dict(file='2026/sprint-series/2026Sprint SeriesOverall.htm', fleet='Overall'),
+            dict(file='2026/sprint-series/2026Sprint SeriesOverallSM.htm', fleet='Senior',
+                 display_only=True),
+            dict(file='2026/sprint-series/2026Sprint SeriesOverallJM.htm', fleet='Junior',
+                 display_only=True),
+        ],
     ),
 
     # --- Ulsters @ Strangford Lough YC (17–18 May) — 3 series -----------------

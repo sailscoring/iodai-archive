@@ -248,12 +248,38 @@ manifest.py               the curated competitor-identity golden record (#218)
    ```
    `validate` must pass (every boat's reconstructed Nett matches the page) before
    the file is trustworthy.
-5. **Import** `series/<out>.sailscoring` into the IODAI workspace
-   (Series list → Import Series).
+5. **Publish as-published** (every season through 2026 — see below): pin the
+   series' public slug and fleet sub-paths in `published-slugs.json`, mint its
+   id (`python3 compile.py series-dump.json --mint-missing`), extend the
+   identity manifest (`python3 bootstrap.py --extend`, then the namesake pass
+   `python3 review.py --refresh` / `--apply`), recompile `manifest.json`, and
+   emit the config (`python3 emit_as_published_config.py`). A push to main runs
+   CI, which generates the ingest documents and pushes them to the workspace.
+
+## As-published ingest (ADR-010)
+
+Every IODAI season **through 2026** was scored in Sailwave, so the workspace
+holds it **as published** (app ADR-010): the captures in `sources/` are
+ingested and displayed verbatim, never re-scored. `emit_as_published_config.py`
+turns the event definitions into `as-published.config.json`; CI
+(`.github/workflows/as-published.yml`) runs the app's `archive-generate` over
+it and pushes the documents and the identity manifest with the workspace's
+archivist key. The `.sailscoring` files in `series/` and `build.py validate`
+remain as the reconstruction's provenance and a parse check.
+
+2026 was full-fidelity while the season ran (reconstructed and imported as
+the events happened); in November 2026 its eight live series were converted
+in place (`as-published push --convert`, same series ids) and the rest of the
+season added. Pages publish under the year-grouped scheme
+(`/p/iodai/2026/<event>/<fleet>`); the 2026 series' earlier
+`/p/iodai/2026-<event>/…` paths redirect.
+
+From 2027 (`CUTOFF_YEAR`), series scored in-app are full-fidelity and never
+ingested here; `adopt` below applies to those.
 
 ## Updating or re-importing a live series (`adopt`)
 
-A *first* import discards the file's `seriesId` and mints a new one, but the
+*For full-fidelity series only (2027 on).* A *first* import discards the file's `seriesId` and mints a new one, but the
 app's **Actions → Update from File** matches an existing series by `seriesId`
 *alone*. So to push a correction or later races onto a series already in the
 workspace, the file must carry that live series' id:

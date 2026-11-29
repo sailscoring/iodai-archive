@@ -29,9 +29,10 @@ series from the id we send, so brand-new archive series never appear in a dump
 first). It mints the deterministic id the built .sailscoring already carries
 (det("<out>/series")) and pins it in adopted-series-ids.json, making the id
 committed data; the ingest then creates the series under that id and every
-later dump returns it. Pre-2026 series only: a 2026+ full-fidelity series gets
-its id from the app on first import (then `build.py adopt`), and pre-minting
-one here would pin a lie.
+later dump returns it. Series before 2027 only (the as-published cutoff in
+emit_as_published_config.py): a 2027+ full-fidelity series gets its id from the
+app on first import (then `build.py adopt`), and pre-minting one here would pin
+a lie.
 """
 import difflib
 import glob
@@ -41,6 +42,7 @@ import re
 import sys
 
 import engine
+from emit_as_published_config import CUTOFF_YEAR
 from identity_manifest import compile_manifest
 
 OUT = 'manifest.json'
@@ -85,13 +87,13 @@ def diagnose_missing(unresolved_names, live_names):
 
 
 def mint_missing(unresolved):
-    """Pin deterministic ids for pre-2026 series never seen by the workspace
+    """Pin deterministic ids for pre-2027 series never seen by the workspace
     (see the module docstring). Returns the newly pinned {out: id} map."""
     minted = {}
     for out, _name in unresolved:
         m = re.search(r'(19|20)\d{2}', out)
-        if not m or int(m.group(0)) >= 2026:
-            print(f'  ! {out}: not pre-2026 — not minting (import + adopt instead)')
+        if not m or int(m.group(0)) >= CUTOFF_YEAR:
+            print(f'  ! {out}: not pre-{CUTOFF_YEAR} — not minting (import + adopt instead)')
             continue
         minted[out] = engine.det(f'{out}/series')
     if minted:

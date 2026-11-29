@@ -131,6 +131,9 @@ and `../sailscoring/reference/2025-IODAI-Major-Event-SIs-v1.0.pdf` for the SIs.
 - **End every commit message with:**
   `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>`
 - **Do not push unless asked.** Commit locally; let the human review and push.
-- Importing files into the production workspace is a manual step a human performs
-  in the app — this repo's job ends at producing a validated `.sailscoring` file
-  (and `adopt`ing when updating a live one).
+- Every season through 2026 is **as-published** (app ADR-010): CI ingests it on
+  a push to main (see README "As-published ingest"), so committing the config,
+  pins and manifest *is* the publish — another reason never to push unasked.
+  From 2027 (`CUTOFF_YEAR` in `emit_as_published_config.py`) series scored
+  in-app are full-fidelity: importing `.sailscoring` files for those is a manual
+  step a human performs in the app (and `adopt`ing when updating a live one).

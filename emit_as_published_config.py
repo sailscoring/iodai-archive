@@ -7,8 +7,11 @@ a dump, not new knowledge. Series ids come from `manifest.json`'s pinned
 slug→UUID map (the ids already live in the production workspace, so the
 as-published ingest updates those series in place via `--convert`).
 
-Scope: **2025 and earlier only.** 2026 events are the current season and stay
-full-fidelity per the ADR — scored in-app, never ingested here.
+Scope: **2026 and earlier** — every season IODAI scored in Sailwave. Series
+from CUTOFF_YEAR on are expected to be scored in-app (full-fidelity, per the
+ADR) and are never ingested here. 2026 was full-fidelity until November 2026
+(reconstructed and imported while the season ran); its eight live series are
+converted in place by one `as-published push --convert` — see README.
 
     python3 emit_as_published_config.py
 """
@@ -22,7 +25,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
-CUTOFF_YEAR = 2026  # exclusive: series from this year on are full-fidelity
+CUTOFF_YEAR = 2027  # exclusive: series from this year on are full-fidelity
 
 # Known series-kind suffixes on the archive slugs; stripping one yields the
 # event's shared published slug (three series publish into one event page).
@@ -86,7 +89,13 @@ def series_year(s) -> int:
 def fleets_for(s):
     fleets = []
     used = set()
-    for src in s['sources']:
+    # `as_published` overrides the reconstruction's sources where the published
+    # pages don't map one-to-one onto them (2026 Sprint: one combined standing
+    # plus per-fleet views of it). An entry with display_only=True is a second
+    # presentation of racing another page already ranks (app ADR-010 §6b): it
+    # publishes and renders, but its rows join the structural fleet's
+    # competitors and earn no place.
+    for src in s.get('as_published') or s['sources']:
         if src.get('fleet_from_col'):
             # One published table carrying a Fleet column (the Sprint Series
             # pages): as published, that's a single page.
@@ -107,6 +116,7 @@ def fleets_for(s):
             # Carry per-race detail tables wherever the capture published
             # them (2018+ Sailwave exports mostly; older pages have none).
             'includeRaces': True,
+            **({'displayOnly': True} if src.get('display_only') else {}),
         })
     return fleets
 
@@ -244,7 +254,7 @@ def main() -> int:
         json.dump(config, f, indent=2, ensure_ascii=False)
         f.write('\n')
     print(f'as-published.config.json: {len(entries)} series '
-          f'({skipped_current} current-season series left full-fidelity)')
+          f'({skipped_current} series from {CUTOFF_YEAR} on left full-fidelity)')
     return 0
 
 
