@@ -51,7 +51,7 @@ Gold/Silver/Bronze is a prize subdivision within each.
 
 | Year | Leinsters | Ulsters | Connachts | Munsters | Nationals | Trials | NTW | Sprint |
 |-----:|:---------:|:-------:|:---------:|:--------:|:---------:|:------:|:---:|:------:|
-| 2026 | ◻️ | ✅ | ◻️ | ✅ | ◻️ | — | ◻️ | ✅ |
+| 2026 | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ |
 | 2025 | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ |
 | 2024 | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | ✅ |
 | 2023 | ✅ | ✅ | ✅ | ✅ | ✅ | — | ✅ | — |
@@ -182,7 +182,7 @@ from the hub pages but never crawled by the Wayback Machine, and iodai.com
 dropped `/media/` in its WordPress migration — recovery would need IODAI's own
 records. SOURCES.md lists every URL per year.
 
-**National Training Week** (`iodai-ntw-<year>-…`, 2021–2025 built): the
+**National Training Week** (`iodai-ntw-<year>-…`, 2021–2026 built): the
 **Halloween Regatta** is one combined start — Main and Crosbie groups race
 together, and the **Halloween Cup** and **Crosbie Cup** are prizes decided
 within it. Each year's combined/Overall page scores that start contiguously

@@ -103,7 +103,7 @@ and `pnpm`. That keeps one canonical matcher rather than a Python fork of it.
   identity & ranking goal, not as unrelated event types. See #3/#4.
 - **National Training Week (NTW)** is the umbrella event; its **Halloween
   Regatta** is one combined start in which the **Halloween Cup** and the
-  **Crosbie Cup** are prizes. Built (2021–2025) as one series with one combined
+  **Crosbie Cup** are prizes. Built (2021–2026) as one series with one combined
   fleet from each year's combined/Overall page; the per-Division and per-group
   (Crosbie) pages are filtered views or subset re-scores of the same races and
   are deliberately skipped as duplicates. See the README "National Training

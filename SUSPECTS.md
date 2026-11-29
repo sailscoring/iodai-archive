@@ -43,10 +43,12 @@ note for the policy.
 
 ## The suspects
 
-16 boats across 11 series. "Δ" is re-scored minus published.
+18 boats across 12 series. "Δ" is re-scored minus published.
 
 | Year | Event / fleet | Sail | Boat | Published | Re-scored | Δ | Why it can't be reproduced |
 |------|---------------|------|------|-----------|-----------|----|----------------------------|
+| 2026 | Connachts — Main (Senior) | 1698 | Jess Walsh | 36.1 | 32.4 | −3.7 | ZFP cell (18.1) with no finish place in the race table; 18.1 − 7.4 (20% of 37) isn't a whole place |
+| 2026 | Connachts — Main (Senior) | 1649 | John Keating | 47.1 | 43.4 | −3.7 | ZFP cell (12.1); same as 1698 |
 | 2024 | Munsters — Main (Junior) | 1391 | Oscar Rowan | 87 | 83.6 | −3.4 | ZFP cell (21.0); published whole-number penalty doesn't follow from his reconstructed position |
 | 2024 | Nationals — Main (Senior) | 1673 | Eoin Pierse | 295 | 289.4 | −5.6 | ZFP cell (46.0); whole-number penalty not reproducible from the tenth-rounded position |
 | 2022 | Leinsters — Main (Senior) | 1639 | Felix Dion | 61 | 61.5 | +0.5 | Tie for 17th in R1; page scored both boats 17.0, app applies RRS A8.1 averaging (17.5) |

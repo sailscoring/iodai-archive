@@ -1,0 +1,4133 @@
+
+
+
+<!doctype html>
+<html lang="en-US">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="description" content="sailwave results">
+<meta name="viewport" content="width=device-width">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+
+<title>Sailwave results for National Training Week - Halloween Cup at Lough Ree Yacht Club 2026</title>
+
+<style type="text/css">
+body {font: 72% arial, helvetica, sans-serif; text-align: center;}
+.hardleft  {text-align: left; float: left;  margin: 15px 0 15px 25px;}
+.hardright {text-align: right; float: right; margin: 15px 25px 15px 0;}
+table {text-align: left; margin: 0px auto 30px auto; font-size: 1em; border-collapse: collapse; border: 1px #fff solid;}
+td, th {padding: 4px; border: 2px #fff solid; vertical-align: top;}
+.caption {padding: 5px; text-align: center; border: 0; font-weight: bold;}
+h1 {font-size: 1.6em;}
+h2 {font-size: 1.4em;}
+h3 {font-size: 1.2em;}
+p {text-align: center;}
+th {background-color: #aaf;}
+.contents {text-align: left; margin-left: 20%;}
+.even {background-color: #bbf;}
+.odd {background-color: #ddf;}
+.natflag {border: 1px #999 solid;}
+.nattext {font-size: 0.8em;}
+.place1 {font-weight: bold; background-color: #ffffaa;}
+.place2 {font-weight: bold; background-color: #aaaaff;}
+.place3 {font-weight: bold; background-color: #ffaaaa;}
+.placen {}
+table.headertable {border: 0px;}
+table.headertable td{border: 0px;}
+</style>
+
+<script type="text/javascript">
+</script>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<script>
+
+function swGetURLArgs() {
+
+  var url = location.href;
+  var qs  = url.substring(url.indexOf('?') + 1).split('&');
+
+  for(var i = 0, result = {}; i < qs.length; i++) {
+    qs[i]            = qs[i].split('=');
+    result[qs[i][0]] = decodeURIComponent(qs[i][1]);
+  }
+
+  return result;
+}
+
+//
+//  name=HighlightDiscards
+//  dependencies=jQuery
+//  description=Highlight discard scores in summary tables where discards are in ().
+//  author=Jon Eskdale
+//  date=2018-11-11
+//  version=1.1
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var discardSelector = '.summaryrace';
+var discardText     = /\b\)/;
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var discardColour   = '#f2f2f2';
+
+// create array of race column numbers for first table (summarytable)
+var ths = document.getElementsByTagName('col');
+var column =[];
+for (var i=0; i<ths.length; i++) {
+        if (ths[i].classList[0] === "race") {
+                column.push(i);
+        } else {
+                if (column.length !=0) {
+                        break;
+                }
+        }
+}
+//console.log(column);
+
+//  Set a class of summaryrace for all race cells in summary table body
+//
+for (var i=0; i<column.length; i++) {
+        $(".summarytable tbody tr td:nth-child(" + (column[i]+1) +")").addClass("summaryrace");
+}
+
+// Change the background color for cells with class of summaryrace and that match regular expression text
+$(function () {
+
+  $(discardSelector).filter(function() {
+    return discardText.test($(this).text());
+  }).css("background", discardColour);
+
+});
+});
+//
+//  name=HighlightWins3v3
+//  dependencies=jQuery
+//  description=Highlight winning scores in summary tables.
+//  author=Jon Eskdale based on an idea by Colin Jenkins
+//  date=2016-07-04
+//  version=3.0  For use with Sailwave from V2.22.x
+//  Requires the following lines in the Results.htm file (Results.htm is in the Templates directory)
+//  string.set("summary.col.race.rank1.td",   "rank1")
+//  string.set("summary.col.race.rank2.td",   "rank2")
+//  string.set("summary.col.race.rank3.td",   "rank3")
+
+//  url=http://sailwave.com
+//  email=jon@sailwave.com
+//  twitter=eskdale
+//  comments=Edit colours to colours of your choice
+//
+
+$(document).ready(function() {
+var selectorRank1 = '.rank1';
+var selectorRank2 = '.rank2';
+var selectorRank3 = '.rank3';
+
+// Results with these codes will not get highlighted add or remove codes to your choice
+var ignoreText   = /^(?!.*\b(DNC|DNF|DNS|OCS|BFD|UFD|RET|DSQ|DGM|DNE)\b).*/i
+
+// Edit these colours to change the highlight colours for 1st, 2nd and 3rd
+var winsColour   = '#ffd700';
+var twoColour    = '#6a91c5';
+var threeColour  = '#da6841';
+
+
+// Change the background color for cells with class of rank1-3 and don't have a code specified
+$(function () {
+
+  $(selectorRank1).filter(function() {
+    return ignoreText.test($(this).text());
+  }).css("background", winsColour);
+  $(selectorRank2).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", twoColour);
+  $(selectorRank3).filter(function() {
+        return ignoreText.test($(this).text());
+  }).css("background", threeColour);
+
+});
+});
+</script>
+<link rel="shortcut icon" type="image/ico" href="https://www.sailwave.com/favicon.ico"/>
+</head>
+
+<body>
+
+<header>
+</header>
+<table class="headertable" cellspacing="0" width="100%" cellpadding="0" border="0">
+<tbody>
+<div id="wrap">
+
+<tr>
+<td width="30%">
+<img id="venueburgee" style="display:block; height:100px;"  src="https://www.sailwave.com/results/swlogo30.jpg" alt="venue burgee" />
+</td>
+
+<td width="40%" align="center">
+<h1>National Training Week - Halloween Cup</h1>
+<h2>Lough Ree Yacht Club</h2>
+</td>
+
+<td width="30%">
+<img id="eventburgee" style="display:block; height:100px;" src="https://iodai.com/wp-content/uploads/2014/06/NTW-2026.jpg" alt="event burgee" align="right" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<div style="clear:both;"></div>
+
+<style>
+div.applicant-break {page-break-after:always;}
+</style>
+<h3 class="seriestitle">Results are provisional as of 14:05 on October 31, 2026</h3>
+<h3 class="summarytitle" id="summaryjunior">Junior Fleet</h3>
+<div class="caption summarycaption">Sailed: 4, Discards: 1, To count: 3, Entries: 60, Scoring system: Appendix A</div>
+<table class="summarytable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="16">
+<col class="rank" />
+<col class="fleet" />
+<col class="class" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmagegroup" />
+<col class="helmsex" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="race" />
+<col class="total" />
+<col class="nett" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Cup</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Age</th>
+<th>Gender</th>
+<th><a class="racelink" href="#r1junior">R1</a></th>
+<th><a class="racelink" href="#r2junior">R2</a></th>
+<th><a class="racelink" href="#r3junior">R3</a></th>
+<th><a class="racelink" href="#r4junior">R4</a></th>
+<th>Total</th>
+<th>Nett</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd summaryrow">
+<td>1st</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1682</td>
+<td>IRL</td>
+<td>Robert Tottenham</td>
+<td>LDYC / RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>(5.0)</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td  class="rank1">1.0</td>
+<td>8.0</td>
+<td>3.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>2nd</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1622</td>
+<td>IRL</td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td  class="rank3">3.0</td>
+<td>(4.0)</td>
+<td  class="rank2">2.0</td>
+<td>4.0</td>
+<td>13.0</td>
+<td>9.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>3rd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1668</td>
+<td>IRL</td>
+<td>Dan Murnane</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>4.0</td>
+<td>(5.0)</td>
+<td>4.0</td>
+<td  class="rank2">2.0</td>
+<td>15.0</td>
+<td>10.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>4th</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1617</td>
+<td>IRL</td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td  class="rank1">1.0</td>
+<td>(12.0)</td>
+<td>8.0</td>
+<td  class="rank3">3.0</td>
+<td>24.0</td>
+<td>12.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>5th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1692</td>
+<td>IRL</td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>F</td>
+<td  class="rank2">2.0</td>
+<td>(11.0)</td>
+<td>6.0</td>
+<td>6.0</td>
+<td>25.0</td>
+<td>14.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>6th</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1557</td>
+<td>IRL</td>
+<td>Oliver Gundersen</td>
+<td>SLYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>(10.0)</td>
+<td  class="rank3">3.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>25.0</td>
+<td>15.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>7th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1613</td>
+<td>IRL</td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>(35.0)</td>
+<td  class="rank2">2.0</td>
+<td>9.0</td>
+<td>9.0</td>
+<td>55.0</td>
+<td>20.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>8th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1707</td>
+<td>IRL</td>
+<td>Niall Rodgers</td>
+<td>Other</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>7.0</td>
+<td>8.0</td>
+<td>5.0</td>
+<td>(17.0)</td>
+<td>37.0</td>
+<td>20.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>9th</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1632</td>
+<td>IRL</td>
+<td>Rian Foy Joyce</td>
+<td>LRYC / RSGYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>(16.0)</td>
+<td>14.0</td>
+<td  class="rank3">3.0</td>
+<td>14.0</td>
+<td>47.0</td>
+<td>31.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>10th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1629</td>
+<td>IRL</td>
+<td>Tom Powell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>6.0</td>
+<td>10.0</td>
+<td>17.0</td>
+<td>(27.0)</td>
+<td>60.0</td>
+<td>33.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>11th</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1700</td>
+<td>IRL</td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>8.0</td>
+<td>15.0</td>
+<td>(22.0)</td>
+<td>11.0</td>
+<td>56.0</td>
+<td>34.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>12th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1703</td>
+<td>IRL</td>
+<td>Thomas Mellett</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>9.0</td>
+<td>18.0</td>
+<td>13.0</td>
+<td>(21.0)</td>
+<td>61.0</td>
+<td>40.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>13th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1462</td>
+<td>IRL</td>
+<td>Will McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>11.0</td>
+<td>16.0</td>
+<td>(18.0)</td>
+<td>13.0</td>
+<td>58.0</td>
+<td>40.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>14th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1593</td>
+<td>IRL</td>
+<td>Jacopo Javier (J.J.)</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>18.0</td>
+<td>13.0</td>
+<td>10.0</td>
+<td>(20.0)</td>
+<td>61.0</td>
+<td>41.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>15th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>929</td>
+<td>IRL</td>
+<td>Eimear Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>(31.0)</td>
+<td>7.0</td>
+<td>23.0</td>
+<td>16.0</td>
+<td>77.0</td>
+<td>46.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>16th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1651</td>
+<td>IRL</td>
+<td>Olaf Sorensen</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>23.0</td>
+<td>(36.0)</td>
+<td>16.0</td>
+<td>8.0</td>
+<td>83.0</td>
+<td>47.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>17th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1502</td>
+<td>IRL</td>
+<td>William Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>19.0</td>
+<td>(21.0)</td>
+<td>11.0</td>
+<td>19.0</td>
+<td>70.0</td>
+<td>49.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>18th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1696</td>
+<td>IRL</td>
+<td>Lily Song</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>25.0</td>
+<td>6.0</td>
+<td>19.0</td>
+<td>(61.0 RET)</td>
+<td>111.0</td>
+<td>50.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>19th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1022</td>
+<td>IRL</td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>20.0</td>
+<td>19.0</td>
+<td>(21.0)</td>
+<td>12.0</td>
+<td>72.0</td>
+<td>51.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>20th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1676</td>
+<td>IRL</td>
+<td>Harry George</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>17.0</td>
+<td>24.0</td>
+<td>15.0</td>
+<td>(61.0 RET)</td>
+<td>117.0</td>
+<td>56.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>21st</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1609</td>
+<td>IRL</td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>12</td>
+<td>M</td>
+<td>22.0</td>
+<td>(25.0)</td>
+<td>20.0</td>
+<td>15.0</td>
+<td>82.0</td>
+<td>57.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>22nd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1555</td>
+<td>IRL</td>
+<td>Alex Breen</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>12.0</td>
+<td>28.0</td>
+<td>(37.0)</td>
+<td>18.0</td>
+<td>95.0</td>
+<td>58.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>23rd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>18597</td>
+<td>USA</td>
+<td>Will Butler</td>
+<td>HYC / AYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>27.0</td>
+<td>20.0</td>
+<td>14.0</td>
+<td>(30.0)</td>
+<td>91.0</td>
+<td>61.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>24th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1663</td>
+<td>IRL</td>
+<td>Kate Donagh</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>15.0</td>
+<td>17.0</td>
+<td>30.0</td>
+<td>(32.0)</td>
+<td>94.0</td>
+<td>62.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>25th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1089</td>
+<td>IRL</td>
+<td>Hugh Williams</td>
+<td>SLYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>(29.0)</td>
+<td>26.0</td>
+<td>27.0</td>
+<td>10.0</td>
+<td>92.0</td>
+<td>63.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>26th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1433</td>
+<td>IRL</td>
+<td>Dylan Fahy</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>13.0</td>
+<td>23.0</td>
+<td>(38.0)</td>
+<td>28.0</td>
+<td>102.0</td>
+<td>64.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>27th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1656</td>
+<td>IRL</td>
+<td>Dan Algeo</td>
+<td>RSGYC / BSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>21.0</td>
+<td>22.0</td>
+<td>(29.0)</td>
+<td>25.0</td>
+<td>97.0</td>
+<td>68.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>28th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1685</td>
+<td>IRL</td>
+<td>Brian Coad</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>26.0</td>
+<td>(27.0)</td>
+<td>25.0</td>
+<td>24.0</td>
+<td>102.0</td>
+<td>75.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>29th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1147</td>
+<td>IRL</td>
+<td>Harry Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>34.0</td>
+<td>9.0</td>
+<td>34.0</td>
+<td>(36.0)</td>
+<td>113.0</td>
+<td>77.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>30th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>924</td>
+<td>IRL</td>
+<td>Zara Cullen</td>
+<td>MSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>14.0</td>
+<td>33.0</td>
+<td>(40.0)</td>
+<td>34.0</td>
+<td>121.0</td>
+<td>81.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>31st</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1672</td>
+<td>IRL</td>
+<td>Cormac Whelan</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>40.0</td>
+<td>31.0</td>
+<td>12.0</td>
+<td>(61.0 RET)</td>
+<td>144.0</td>
+<td>83.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>32nd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1444</td>
+<td>IRL</td>
+<td>Cillian Smith</td>
+<td>HYC / Clontarf</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>(39.0)</td>
+<td>34.0</td>
+<td>31.0</td>
+<td>22.0</td>
+<td>126.0</td>
+<td>87.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>33rd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1704</td>
+<td>IRL</td>
+<td>Quinn Rowan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>(30.0)</td>
+<td>30.0</td>
+<td>28.0</td>
+<td>29.0</td>
+<td>117.0</td>
+<td>87.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>34th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>2304</td>
+<td>IRL</td>
+<td>Dara OSuilleabhain</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>24.0</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>7.0</td>
+<td>153.0</td>
+<td>92.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>35th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1642</td>
+<td>IRL</td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>32.0</td>
+<td>29.0</td>
+<td>32.0</td>
+<td>(61.0 OCS)</td>
+<td>154.0</td>
+<td>93.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>36th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>407</td>
+<td>IRL</td>
+<td>Seb Harris</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>36.0</td>
+<td>(43.0)</td>
+<td>26.0</td>
+<td>35.0</td>
+<td>140.0</td>
+<td>97.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>37th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>7</td>
+<td>IRL</td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>37.0</td>
+<td>(38.0)</td>
+<td>36.0</td>
+<td>26.0</td>
+<td>137.0</td>
+<td>99.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>38th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1434</td>
+<td>IRL</td>
+<td>Michelle Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>38.0</td>
+<td>40.0</td>
+<td>(42.0)</td>
+<td>23.0</td>
+<td>143.0</td>
+<td>101.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>39th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1564</td>
+<td>IRL</td>
+<td>Hugo Cobbe</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>33.0</td>
+<td>44.0</td>
+<td>24.0</td>
+<td>(61.0 RET)</td>
+<td>162.0</td>
+<td>101.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>40th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1166</td>
+<td>IRL</td>
+<td>Fiach O Byrne</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>28.0</td>
+<td>35.0</td>
+<td>(61.0 OCS)</td>
+<td>40.0</td>
+<td>164.0</td>
+<td>103.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>41st</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1621</td>
+<td>IRL</td>
+<td>Hugh Slattery</td>
+<td>LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>(41.0)</td>
+<td>41.0</td>
+<td>33.0</td>
+<td>31.0</td>
+<td>146.0</td>
+<td>105.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>42nd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>906</td>
+<td>IRL</td>
+<td>John McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>42.0</td>
+<td>32.0</td>
+<td>(43.0)</td>
+<td>38.0</td>
+<td>155.0</td>
+<td>112.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>43rd</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1275</td>
+<td>IRL</td>
+<td>Ciaran Keating</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>44.0</td>
+<td>39.0</td>
+<td>(45.0)</td>
+<td>33.0</td>
+<td>161.0</td>
+<td>116.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>44th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1536</td>
+<td>IRL</td>
+<td>Beatrice Staunton</td>
+<td>WHSC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>(43.0)</td>
+<td>42.0</td>
+<td>39.0</td>
+<td>37.0</td>
+<td>161.0</td>
+<td>118.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>45th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1485</td>
+<td>IRL</td>
+<td>Arthur Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>45.0</td>
+<td>(61.0 DNC)</td>
+<td>35.0</td>
+<td>39.0</td>
+<td>180.0</td>
+<td>119.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>46th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>288</td>
+<td>CHL</td>
+<td>Elsie Craig</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>(47.0)</td>
+<td>37.0</td>
+<td>41.0</td>
+<td>41.0</td>
+<td>166.0</td>
+<td>119.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>47th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>991</td>
+<td>IRL</td>
+<td>Hugo O'Toole</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>(46.0)</td>
+<td>45.0</td>
+<td>44.0</td>
+<td>42.0</td>
+<td>177.0</td>
+<td>131.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>48th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1582</td>
+<td>IRL</td>
+<td>Beatrice O'Sullivan</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>48.0</td>
+<td>(61.0 DNC)</td>
+<td>46.0</td>
+<td>61.0 RET</td>
+<td>216.0</td>
+<td>155.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1380</td>
+<td>IRL</td>
+<td>Ceala Foy Joyce</td>
+<td>LRYC / RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1495</td>
+<td>IRL</td>
+<td>Ciara Macnamara</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1634</td>
+<td>IRL</td>
+<td>Aine Cahill</td>
+<td>HYC / SDC</td>
+<td>Gold</td>
+<td>12</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1583</td>
+<td>IRL</td>
+<td>Ally ORiordan</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1276</td>
+<td>IRL</td>
+<td>Heidi Murray</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>170</td>
+<td>IRL</td>
+<td>Eva Ryan</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1647</td>
+<td>IRL</td>
+<td>Freddy Hofler</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1545</td>
+<td>IRL</td>
+<td>Izzy Fitgibbon</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1451</td>
+<td>IRL</td>
+<td>Nina Monagnan</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1296</td>
+<td>IRL</td>
+<td>Pippa Orton</td>
+<td>LDYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="odd summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1597</td>
+<td>IRL</td>
+<td>Rory Barron</td>
+<td>HYC / SDC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+<tr class="even summaryrow">
+<td>49th</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1608</td>
+<td>IRL</td>
+<td>Willow Murray</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>(61.0 DNC)</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>61.0 DNC</td>
+<td>244.0</td>
+<td>183.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r1junior">R1 - Junior Fleet&nbsp;-&nbsp;31/10/26</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="fleet" />
+<col class="class" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmagegroup" />
+<col class="helmsex" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Cup</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Age</th>
+<th>Gender</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1617</td>
+<td>IRL</td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>2</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1692</td>
+<td>IRL</td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>F</td>
+<td>4</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1622</td>
+<td>IRL</td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>5</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1668</td>
+<td>IRL</td>
+<td>Dan Murnane</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>6</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1682</td>
+<td>IRL</td>
+<td>Robert Tottenham</td>
+<td>LDYC / RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>8</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1629</td>
+<td>IRL</td>
+<td>Tom Powell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>9</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1707</td>
+<td>IRL</td>
+<td>Niall Rodgers</td>
+<td>Other</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>10</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1700</td>
+<td>IRL</td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>11</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1703</td>
+<td>IRL</td>
+<td>Thomas Mellett</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>12</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1557</td>
+<td>IRL</td>
+<td>Oliver Gundersen</td>
+<td>SLYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>13</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1462</td>
+<td>IRL</td>
+<td>Will McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>14</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1555</td>
+<td>IRL</td>
+<td>Alex Breen</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>17</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1433</td>
+<td>IRL</td>
+<td>Dylan Fahy</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>19</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>924</td>
+<td>IRL</td>
+<td>Zara Cullen</td>
+<td>MSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>21</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1663</td>
+<td>IRL</td>
+<td>Kate Donagh</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>22</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1632</td>
+<td>IRL</td>
+<td>Rian Foy Joyce</td>
+<td>LRYC / RSGYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>25</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1676</td>
+<td>IRL</td>
+<td>Harry George</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>26</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1593</td>
+<td>IRL</td>
+<td>Jacopo Javier (J.J.)</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>27</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1502</td>
+<td>IRL</td>
+<td>William Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>28</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1022</td>
+<td>IRL</td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>29</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1656</td>
+<td>IRL</td>
+<td>Dan Algeo</td>
+<td>RSGYC / BSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>30</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1609</td>
+<td>IRL</td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>12</td>
+<td>M</td>
+<td>31</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1651</td>
+<td>IRL</td>
+<td>Olaf Sorensen</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>32</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>2304</td>
+<td>IRL</td>
+<td>Dara OSuilleabhain</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>33</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1696</td>
+<td>IRL</td>
+<td>Lily Song</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>34</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1685</td>
+<td>IRL</td>
+<td>Brian Coad</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>35</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>18597</td>
+<td>USA</td>
+<td>Will Butler</td>
+<td>HYC / AYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>36</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1166</td>
+<td>IRL</td>
+<td>Fiach O Byrne</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>37</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1089</td>
+<td>IRL</td>
+<td>Hugh Williams</td>
+<td>SLYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>38</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1704</td>
+<td>IRL</td>
+<td>Quinn Rowan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>39</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>929</td>
+<td>IRL</td>
+<td>Eimear Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>40</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1642</td>
+<td>IRL</td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>41</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1564</td>
+<td>IRL</td>
+<td>Hugo Cobbe</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>42</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1147</td>
+<td>IRL</td>
+<td>Harry Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>46</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1613</td>
+<td>IRL</td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>48</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>407</td>
+<td>IRL</td>
+<td>Seb Harris</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>50</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>7</td>
+<td>IRL</td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>51</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1434</td>
+<td>IRL</td>
+<td>Michelle Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>52</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1444</td>
+<td>IRL</td>
+<td>Cillian Smith</td>
+<td>HYC / Clontarf</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>53</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1672</td>
+<td>IRL</td>
+<td>Cormac Whelan</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>54</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1621</td>
+<td>IRL</td>
+<td>Hugh Slattery</td>
+<td>LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>55</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>906</td>
+<td>IRL</td>
+<td>John McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>56</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1536</td>
+<td>IRL</td>
+<td>Beatrice Staunton</td>
+<td>WHSC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>57</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1275</td>
+<td>IRL</td>
+<td>Ciaran Keating</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>58</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1485</td>
+<td>IRL</td>
+<td>Arthur Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>59</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>991</td>
+<td>IRL</td>
+<td>Hugo O'Toole</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>60</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>288</td>
+<td>CHL</td>
+<td>Elsie Craig</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>61</td>
+<td>47.0</td>
+</tr>
+<tr class="even racerow">
+<td>48</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1582</td>
+<td>IRL</td>
+<td>Beatrice O'Sullivan</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>62</td>
+<td>48.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r2junior">R2 - Junior Fleet&nbsp;-&nbsp;31/10/26</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="fleet" />
+<col class="class" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmagegroup" />
+<col class="helmsex" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Cup</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Age</th>
+<th>Gender</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1682</td>
+<td>IRL</td>
+<td>Robert Tottenham</td>
+<td>LDYC / RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1613</td>
+<td>IRL</td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>7</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1557</td>
+<td>IRL</td>
+<td>Oliver Gundersen</td>
+<td>SLYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>8</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1622</td>
+<td>IRL</td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>9</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1668</td>
+<td>IRL</td>
+<td>Dan Murnane</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>10</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1696</td>
+<td>IRL</td>
+<td>Lily Song</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>13</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>929</td>
+<td>IRL</td>
+<td>Eimear Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>14</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1707</td>
+<td>IRL</td>
+<td>Niall Rodgers</td>
+<td>Other</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>15</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1147</td>
+<td>IRL</td>
+<td>Harry Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>16</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1629</td>
+<td>IRL</td>
+<td>Tom Powell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>17</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1692</td>
+<td>IRL</td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>F</td>
+<td>18</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1617</td>
+<td>IRL</td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>19</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1593</td>
+<td>IRL</td>
+<td>Jacopo Javier (J.J.)</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>20</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1632</td>
+<td>IRL</td>
+<td>Rian Foy Joyce</td>
+<td>LRYC / RSGYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>21</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1700</td>
+<td>IRL</td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>23</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1462</td>
+<td>IRL</td>
+<td>Will McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>24</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1663</td>
+<td>IRL</td>
+<td>Kate Donagh</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>25</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1703</td>
+<td>IRL</td>
+<td>Thomas Mellett</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>26</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1022</td>
+<td>IRL</td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>27</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>18597</td>
+<td>USA</td>
+<td>Will Butler</td>
+<td>HYC / AYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>30</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1502</td>
+<td>IRL</td>
+<td>William Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>31</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1656</td>
+<td>IRL</td>
+<td>Dan Algeo</td>
+<td>RSGYC / BSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>33</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1433</td>
+<td>IRL</td>
+<td>Dylan Fahy</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>34</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1676</td>
+<td>IRL</td>
+<td>Harry George</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>35</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1609</td>
+<td>IRL</td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>12</td>
+<td>M</td>
+<td>36</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1089</td>
+<td>IRL</td>
+<td>Hugh Williams</td>
+<td>SLYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>37</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1685</td>
+<td>IRL</td>
+<td>Brian Coad</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>38</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1555</td>
+<td>IRL</td>
+<td>Alex Breen</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>40</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1642</td>
+<td>IRL</td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>41</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1704</td>
+<td>IRL</td>
+<td>Quinn Rowan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>42</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1672</td>
+<td>IRL</td>
+<td>Cormac Whelan</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>43</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>906</td>
+<td>IRL</td>
+<td>John McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>44</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>924</td>
+<td>IRL</td>
+<td>Zara Cullen</td>
+<td>MSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>46</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1444</td>
+<td>IRL</td>
+<td>Cillian Smith</td>
+<td>HYC / Clontarf</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>47</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1166</td>
+<td>IRL</td>
+<td>Fiach O Byrne</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>48</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1651</td>
+<td>IRL</td>
+<td>Olaf Sorensen</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>49</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>288</td>
+<td>CHL</td>
+<td>Elsie Craig</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>50</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>7</td>
+<td>IRL</td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>51</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1275</td>
+<td>IRL</td>
+<td>Ciaran Keating</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>52</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1434</td>
+<td>IRL</td>
+<td>Michelle Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>53</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1621</td>
+<td>IRL</td>
+<td>Hugh Slattery</td>
+<td>LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>55</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1536</td>
+<td>IRL</td>
+<td>Beatrice Staunton</td>
+<td>WHSC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>56</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>407</td>
+<td>IRL</td>
+<td>Seb Harris</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>57</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1564</td>
+<td>IRL</td>
+<td>Hugo Cobbe</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>58</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>991</td>
+<td>IRL</td>
+<td>Hugo O'Toole</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>59</td>
+<td>45.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r3junior">R3 - Junior Fleet&nbsp;-&nbsp;31/10/26</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="fleet" />
+<col class="class" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmagegroup" />
+<col class="helmsex" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Cup</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Age</th>
+<th>Gender</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1682</td>
+<td>IRL</td>
+<td>Robert Tottenham</td>
+<td>LDYC / RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1622</td>
+<td>IRL</td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>5</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1632</td>
+<td>IRL</td>
+<td>Rian Foy Joyce</td>
+<td>LRYC / RSGYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>6</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1668</td>
+<td>IRL</td>
+<td>Dan Murnane</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>7</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1707</td>
+<td>IRL</td>
+<td>Niall Rodgers</td>
+<td>Other</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>8</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1692</td>
+<td>IRL</td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>F</td>
+<td>11</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1557</td>
+<td>IRL</td>
+<td>Oliver Gundersen</td>
+<td>SLYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>13</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1617</td>
+<td>IRL</td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>15</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1613</td>
+<td>IRL</td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>17</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1593</td>
+<td>IRL</td>
+<td>Jacopo Javier (J.J.)</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>18</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1502</td>
+<td>IRL</td>
+<td>William Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>19</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1672</td>
+<td>IRL</td>
+<td>Cormac Whelan</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>21</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1703</td>
+<td>IRL</td>
+<td>Thomas Mellett</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>22</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>18597</td>
+<td>USA</td>
+<td>Will Butler</td>
+<td>HYC / AYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>23</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1676</td>
+<td>IRL</td>
+<td>Harry George</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>24</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1651</td>
+<td>IRL</td>
+<td>Olaf Sorensen</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>25</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1629</td>
+<td>IRL</td>
+<td>Tom Powell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>26</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1462</td>
+<td>IRL</td>
+<td>Will McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>28</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1696</td>
+<td>IRL</td>
+<td>Lily Song</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>29</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1609</td>
+<td>IRL</td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>12</td>
+<td>M</td>
+<td>30</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1022</td>
+<td>IRL</td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>32</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1700</td>
+<td>IRL</td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>33</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>929</td>
+<td>IRL</td>
+<td>Eimear Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>34</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1564</td>
+<td>IRL</td>
+<td>Hugo Cobbe</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>35</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1685</td>
+<td>IRL</td>
+<td>Brian Coad</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>37</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>407</td>
+<td>IRL</td>
+<td>Seb Harris</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>38</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1089</td>
+<td>IRL</td>
+<td>Hugh Williams</td>
+<td>SLYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>39</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1704</td>
+<td>IRL</td>
+<td>Quinn Rowan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>40</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1656</td>
+<td>IRL</td>
+<td>Dan Algeo</td>
+<td>RSGYC / BSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>41</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1663</td>
+<td>IRL</td>
+<td>Kate Donagh</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>42</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1444</td>
+<td>IRL</td>
+<td>Cillian Smith</td>
+<td>HYC / Clontarf</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>44</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1642</td>
+<td>IRL</td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>45</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1621</td>
+<td>IRL</td>
+<td>Hugh Slattery</td>
+<td>LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>46</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1147</td>
+<td>IRL</td>
+<td>Harry Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>47</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1485</td>
+<td>IRL</td>
+<td>Arthur Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>48</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>7</td>
+<td>IRL</td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>50</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1555</td>
+<td>IRL</td>
+<td>Alex Breen</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>51</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1433</td>
+<td>IRL</td>
+<td>Dylan Fahy</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>52</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1536</td>
+<td>IRL</td>
+<td>Beatrice Staunton</td>
+<td>WHSC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>53</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>924</td>
+<td>IRL</td>
+<td>Zara Cullen</td>
+<td>MSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>54</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>288</td>
+<td>CHL</td>
+<td>Elsie Craig</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>55</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1434</td>
+<td>IRL</td>
+<td>Michelle Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>56</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>906</td>
+<td>IRL</td>
+<td>John McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>57</td>
+<td>43.0</td>
+</tr>
+<tr class="even racerow">
+<td>44</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>991</td>
+<td>IRL</td>
+<td>Hugo O'Toole</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>58</td>
+<td>44.0</td>
+</tr>
+<tr class="odd racerow">
+<td>45</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1275</td>
+<td>IRL</td>
+<td>Ciaran Keating</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>59</td>
+<td>45.0</td>
+</tr>
+<tr class="even racerow">
+<td>46</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1582</td>
+<td>IRL</td>
+<td>Beatrice O'Sullivan</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>60</td>
+<td>46.0</td>
+</tr>
+<tr class="odd racerow">
+<td>47</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1166</td>
+<td>IRL</td>
+<td>Fiach O Byrne</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>OCS</td>
+<td>61.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="racetitle" id="r4junior">R4 - Junior Fleet&nbsp;-&nbsp;31/10/26</h3>
+<div class="caption racecaption">
+Start: Start 1, Finishes: Place
+</div>
+<table class="racetable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="12">
+<col class="rank" />
+<col class="fleet" />
+<col class="class" />
+<col class="sailno" />
+<col class="nat" />
+<col class="helmname" />
+<col class="club" />
+<col class="division" />
+<col class="helmagegroup" />
+<col class="helmsex" />
+<col class="place" />
+<col class="points" />
+</colgroup>
+<thead>
+<tr class="titlerow">
+<th>Rank</th>
+<th>Fleet</th>
+<th>Cup</th>
+<th>Sail</th>
+<th>Nat</th>
+<th>Name</th>
+<th>Club</th>
+<th>Division</th>
+<th>Age</th>
+<th>Gender</th>
+<th>Place</th>
+<th>Points</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd racerow">
+<td>1</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1682</td>
+<td>IRL</td>
+<td>Robert Tottenham</td>
+<td>LDYC / RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>1</td>
+<td>1.0</td>
+</tr>
+<tr class="even racerow">
+<td>2</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1668</td>
+<td>IRL</td>
+<td>Dan Murnane</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>3</td>
+<td>2.0</td>
+</tr>
+<tr class="odd racerow">
+<td>3</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1617</td>
+<td>IRL</td>
+<td>Andrew Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>5</td>
+<td>3.0</td>
+</tr>
+<tr class="even racerow">
+<td>4</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1622</td>
+<td>IRL</td>
+<td>James Weir</td>
+<td>WHSC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>6</td>
+<td>4.0</td>
+</tr>
+<tr class="odd racerow">
+<td>5</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1557</td>
+<td>IRL</td>
+<td>Oliver Gundersen</td>
+<td>SLYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>8</td>
+<td>5.0</td>
+</tr>
+<tr class="even racerow">
+<td>6</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1692</td>
+<td>IRL</td>
+<td>Kate Walsh</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>F</td>
+<td>9</td>
+<td>6.0</td>
+</tr>
+<tr class="odd racerow">
+<td>7</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>2304</td>
+<td>IRL</td>
+<td>Dara OSuilleabhain</td>
+<td>MBSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>10</td>
+<td>7.0</td>
+</tr>
+<tr class="even racerow">
+<td>8</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1651</td>
+<td>IRL</td>
+<td>Olaf Sorensen</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>13</td>
+<td>8.0</td>
+</tr>
+<tr class="odd racerow">
+<td>9</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1613</td>
+<td>IRL</td>
+<td>John Sheridan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>19</td>
+<td>9.0</td>
+</tr>
+<tr class="even racerow">
+<td>10</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1089</td>
+<td>IRL</td>
+<td>Hugh Williams</td>
+<td>SLYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>20</td>
+<td>10.0</td>
+</tr>
+<tr class="odd racerow">
+<td>11</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1700</td>
+<td>IRL</td>
+<td>Jack Ryan</td>
+<td>MBSC / RCYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>21</td>
+<td>11.0</td>
+</tr>
+<tr class="even racerow">
+<td>12</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1022</td>
+<td>IRL</td>
+<td>Nicholas Nyhan</td>
+<td>RCYC</td>
+<td>Silver</td>
+<td>11</td>
+<td>M</td>
+<td>22</td>
+<td>12.0</td>
+</tr>
+<tr class="odd racerow">
+<td>13</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1462</td>
+<td>IRL</td>
+<td>Will McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>23</td>
+<td>13.0</td>
+</tr>
+<tr class="even racerow">
+<td>14</td>
+<td>Junior</td>
+<td>Main</td>
+<td>1632</td>
+<td>IRL</td>
+<td>Rian Foy Joyce</td>
+<td>LRYC / RSGYC</td>
+<td>Gold</td>
+<td>12</td>
+<td>M</td>
+<td>24</td>
+<td>14.0</td>
+</tr>
+<tr class="odd racerow">
+<td>15</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1609</td>
+<td>IRL</td>
+<td>Theo Crinion</td>
+<td>RSGYC</td>
+<td>Silver</td>
+<td>12</td>
+<td>M</td>
+<td>25</td>
+<td>15.0</td>
+</tr>
+<tr class="even racerow">
+<td>16</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>929</td>
+<td>IRL</td>
+<td>Eimear Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>26</td>
+<td>16.0</td>
+</tr>
+<tr class="odd racerow">
+<td>17</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1707</td>
+<td>IRL</td>
+<td>Niall Rodgers</td>
+<td>Other</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>27</td>
+<td>17.0</td>
+</tr>
+<tr class="even racerow">
+<td>18</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1555</td>
+<td>IRL</td>
+<td>Alex Breen</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>29</td>
+<td>18.0</td>
+</tr>
+<tr class="odd racerow">
+<td>19</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1502</td>
+<td>IRL</td>
+<td>William Arthurs</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>30</td>
+<td>19.0</td>
+</tr>
+<tr class="even racerow">
+<td>20</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1593</td>
+<td>IRL</td>
+<td>Jacopo Javier (J.J.)</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>31</td>
+<td>20.0</td>
+</tr>
+<tr class="odd racerow">
+<td>21</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1703</td>
+<td>IRL</td>
+<td>Thomas Mellett</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>32</td>
+<td>21.0</td>
+</tr>
+<tr class="even racerow">
+<td>22</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1444</td>
+<td>IRL</td>
+<td>Cillian Smith</td>
+<td>HYC / Clontarf</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>33</td>
+<td>22.0</td>
+</tr>
+<tr class="odd racerow">
+<td>23</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1434</td>
+<td>IRL</td>
+<td>Michelle Turner</td>
+<td>LRYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>F</td>
+<td>34</td>
+<td>23.0</td>
+</tr>
+<tr class="even racerow">
+<td>24</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1685</td>
+<td>IRL</td>
+<td>Brian Coad</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>35</td>
+<td>24.0</td>
+</tr>
+<tr class="odd racerow">
+<td>25</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1656</td>
+<td>IRL</td>
+<td>Dan Algeo</td>
+<td>RSGYC / BSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>36</td>
+<td>25.0</td>
+</tr>
+<tr class="even racerow">
+<td>26</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>7</td>
+<td>IRL</td>
+<td>Ray FitzGerald</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>37</td>
+<td>26.0</td>
+</tr>
+<tr class="odd racerow">
+<td>27</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1629</td>
+<td>IRL</td>
+<td>Tom Powell</td>
+<td>RSGYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>38</td>
+<td>27.0</td>
+</tr>
+<tr class="even racerow">
+<td>28</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1433</td>
+<td>IRL</td>
+<td>Dylan Fahy</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>39</td>
+<td>28.0</td>
+</tr>
+<tr class="odd racerow">
+<td>29</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1704</td>
+<td>IRL</td>
+<td>Quinn Rowan</td>
+<td>WHSC / RCYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>40</td>
+<td>29.0</td>
+</tr>
+<tr class="even racerow">
+<td>30</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>18597</td>
+<td>USA</td>
+<td>Will Butler</td>
+<td>HYC / AYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>44</td>
+<td>30.0</td>
+</tr>
+<tr class="odd racerow">
+<td>31</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1621</td>
+<td>IRL</td>
+<td>Hugh Slattery</td>
+<td>LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>46</td>
+<td>31.0</td>
+</tr>
+<tr class="even racerow">
+<td>32</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1663</td>
+<td>IRL</td>
+<td>Kate Donagh</td>
+<td>RSGYC / LDYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>47</td>
+<td>32.0</td>
+</tr>
+<tr class="odd racerow">
+<td>33</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1275</td>
+<td>IRL</td>
+<td>Ciaran Keating</td>
+<td>RCYC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>48</td>
+<td>33.0</td>
+</tr>
+<tr class="even racerow">
+<td>34</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>924</td>
+<td>IRL</td>
+<td>Zara Cullen</td>
+<td>MSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>49</td>
+<td>34.0</td>
+</tr>
+<tr class="odd racerow">
+<td>35</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>407</td>
+<td>IRL</td>
+<td>Seb Harris</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>50</td>
+<td>35.0</td>
+</tr>
+<tr class="even racerow">
+<td>36</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1147</td>
+<td>IRL</td>
+<td>Harry Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>M</td>
+<td>51</td>
+<td>36.0</td>
+</tr>
+<tr class="odd racerow">
+<td>37</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1536</td>
+<td>IRL</td>
+<td>Beatrice Staunton</td>
+<td>WHSC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>52</td>
+<td>37.0</td>
+</tr>
+<tr class="even racerow">
+<td>38</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>906</td>
+<td>IRL</td>
+<td>John McElligott</td>
+<td>RCYC / ISC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>53</td>
+<td>38.0</td>
+</tr>
+<tr class="odd racerow">
+<td>39</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1485</td>
+<td>IRL</td>
+<td>Arthur Hunt</td>
+<td>KYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>54</td>
+<td>39.0</td>
+</tr>
+<tr class="even racerow">
+<td>40</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1166</td>
+<td>IRL</td>
+<td>Fiach O Byrne</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>55</td>
+<td>40.0</td>
+</tr>
+<tr class="odd racerow">
+<td>41</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>288</td>
+<td>CHL</td>
+<td>Elsie Craig</td>
+<td>LDYC / RSGYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>56</td>
+<td>41.0</td>
+</tr>
+<tr class="even racerow">
+<td>42</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>991</td>
+<td>IRL</td>
+<td>Hugo O'Toole</td>
+<td>WHSC</td>
+<td>Bronze</td>
+<td>12</td>
+<td>M</td>
+<td>57</td>
+<td>42.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1696</td>
+<td>IRL</td>
+<td>Lily Song</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>RET</td>
+<td>61.0</td>
+</tr>
+<tr class="even racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1676</td>
+<td>IRL</td>
+<td>Harry George</td>
+<td>HYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>RET</td>
+<td>61.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1672</td>
+<td>IRL</td>
+<td>Cormac Whelan</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>RET</td>
+<td>61.0</td>
+</tr>
+<tr class="even racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1642</td>
+<td>IRL</td>
+<td>Gabrielle Walsh</td>
+<td>NYC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>OCS</td>
+<td>61.0</td>
+</tr>
+<tr class="odd racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1564</td>
+<td>IRL</td>
+<td>Hugo Cobbe</td>
+<td>HYC / SDC</td>
+<td>Bronze</td>
+<td>10</td>
+<td>M</td>
+<td>RET</td>
+<td>61.0</td>
+</tr>
+<tr class="even racerow">
+<td>43</td>
+<td>Junior</td>
+<td>Crosbie</td>
+<td>1582</td>
+<td>IRL</td>
+<td>Beatrice O'Sullivan</td>
+<td>MBSC</td>
+<td>Bronze</td>
+<td>11</td>
+<td>F</td>
+<td>RET</td>
+<td>61.0</td>
+</tr>
+</tbody>
+</table>
+<h3 class="codestitle">Scoring codes used</h3>
+<table class="codestable" cellspacing="0" cellpadding="0" border="0">
+<colgroup span="3"><col class="code" /><col class="description" />
+<col class="points" />
+</colgroup>
+<tr class="titlerow"><th>Code</th><th>Description</th>
+<th>Points</th>
+</tr>
+<tr class="odd coderow"><td>DNC</td><td>Did not come to the starting area</td>
+<td>61</td>
+</tr>
+<tr class="even coderow"><td>OCS</td><td>On course side at start or broke rule 30.1</td>
+<td>61</td>
+</tr>
+<tr class="odd coderow"><td>RET</td><td>Retired</td>
+<td>61</td>
+</tr>
+</table>
+
+<p class="hardleft"><a href="https://"></a><br /><a href="mailto:"></a></p>
+<p class="hardright"><a href="https://iodai.com/ntw-2026-halloween-regatta-crosbie-cup/">iodai.com/ntw-2026-halloween-regatta-crosbie-cup/</a><br /><a href="mailto:"></a></p>
+<p>Sailwave Scoring Software 2.38.01<br /><a href="https://www.sailwave.com">www.sailwave.com</a></p>
+
+</div>
+
+<footer>
+</footer>
+
+<div id="scrollbottom"></div>
+
+</body>
+</html>
+
+

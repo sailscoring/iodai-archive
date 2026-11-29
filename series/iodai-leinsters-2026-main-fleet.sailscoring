@@ -1,0 +1,4843 @@
+{
+  "formatVersion": 6,
+  "seriesId": "c8b0b1cf-be64-5042-bcce-acbaff879b89",
+  "snapshotId": "6b0363be-dddc-56df-911f-941fc4776cd4",
+  "snapshotHistory": [
+    "6b0363be-dddc-56df-911f-941fc4776cd4"
+  ],
+  "exportedAt": "2026-07-19T12:00:00+00:00",
+  "series": {
+    "id": "c8b0b1cf-be64-5042-bcce-acbaff879b89",
+    "name": "IODAI Leinsters 2026 — Main Fleet",
+    "venue": "Howth Yacht Club",
+    "startDate": "2026-07-18",
+    "endDate": "2026-07-19",
+    "venueLogoUrl": "https://logos.sailscoring.ie/hyc.png",
+    "eventLogoUrl": "https://logos.sailscoring.ie/iodai.png",
+    "venueUrl": "",
+    "eventUrl": "https://iodai.com/2026-leinster-championships/",
+    "discardThresholds": [
+      {
+        "minRaces": 4,
+        "discardCount": 1
+      }
+    ],
+    "dnfScoring": "seriesEntries",
+    "ftpHost": "",
+    "ftpPath": "",
+    "includeJsonExport": true,
+    "enabledCompetitorFields": [
+      "club",
+      "nationality",
+      "gender",
+      "age",
+      "subdivision"
+    ],
+    "primaryPersonLabel": "helm",
+    "subdivisionLabel": "Division",
+    "scoringMode": "scratch"
+  },
+  "fleets": [
+    {
+      "id": "d51099d7-24a9-545f-93a4-6daf8305d1c2",
+      "name": "Senior",
+      "displayOrder": 0,
+      "scoringSystem": "scratch"
+    },
+    {
+      "id": "adc546db-d1e9-59b3-9afd-4afcdfeaee1e",
+      "name": "Junior",
+      "displayOrder": 1,
+      "scoringSystem": "scratch"
+    }
+  ],
+  "competitors": [
+    {
+      "id": "855f4920-ff7b-5e1e-82c7-6701943aefab",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1686",
+      "name": "Dylan O'Sullivan",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "8d005477-298b-5014-b7a8-b268a194a1b9",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1675",
+      "name": "Emily Donagh",
+      "club": "RSGYC / LDYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "2ea23887-7544-5f10-98b0-55fe30b3d4bc",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1674",
+      "name": "Maeve Donagh",
+      "club": "RSGYC / LDYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "edf9a519-c6f9-5cec-aed1-72a56d3485ad",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1693",
+      "name": "George Creighton",
+      "club": "RCYC / BSC / MBSC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "84a7cd2d-e28e-5d77-a5ab-761f0d816ab4",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1668",
+      "name": "Ruairi Slattery",
+      "club": "LDYC / RSGYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "106e6556-abe9-552a-8d62-23ca63021fb9",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1641",
+      "name": "Holly Cantwell",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "9a22de86-111f-5d92-82f6-e5b71b9b54a5",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1698",
+      "name": "Jess Walsh",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "475b1600-5ab1-5c46-b133-daad5c57e8cf",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1596",
+      "name": "Lilly Sheridan",
+      "club": "RCYC / WHSC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "a5ee6aec-7cf3-5835-b9f1-b52fb63fab43",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1627",
+      "name": "Kai Lawton",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "badbe431-cd81-556e-afed-729523a83f68",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1666",
+      "name": "Ava Molloy",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "55811e90-15c1-54f3-b869-7d5946a0602f",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1681",
+      "name": "Felix Crinion",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "8aec3d2f-7af5-5a37-b658-0c6108aadf44",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1691",
+      "name": "Jamie Blennnerhassett",
+      "club": "RCYC / KYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "30d60307-1b0e-58e6-b510-bb34b95384fc",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1650",
+      "name": "Brendan Hughes",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "9027406b-d71c-540d-9a6d-d6aacb74b8f5",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1649",
+      "name": "John Keating",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "4dc0164d-e2c8-50cc-9428-1cedf24aed97",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1688",
+      "name": "Philippa Arthurs",
+      "club": "RSGYC / LDYC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "504a73e9-6b1e-54db-a11e-941d9c66ca84",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1552",
+      "name": "Joe Kingston",
+      "club": "KYC / RCYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "936614cb-0660-5c68-9b2d-80d0f64dec58",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1599",
+      "name": "Sadie Bruen",
+      "club": "RCYC / MBSC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "9b4cb2e7-e193-5c71-afe5-465066e84441",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1067",
+      "name": "Kate Kovtun",
+      "club": "LDYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "c20a5293-66d2-5fe3-a7bb-3199ba1c928b",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1671",
+      "name": "Louis Trickett",
+      "club": "RSGYC / NYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "0fc43b6b-9cdc-51a4-b14c-bb337a54497f",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1690",
+      "name": "Oscar Rowan",
+      "club": "WHSC / RCYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "a258f10f-6e9c-573d-9be9-63a9c96f7395",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1595",
+      "name": "Lucia Rosenkowitz",
+      "club": "WHSC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "35c22101-b07c-5159-8a5a-8478588f2d95",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1694",
+      "name": "Arthur Fegan",
+      "club": "MYC / RSGYC / HYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "0e082dc7-0930-5baf-8b77-d5d3450c96ba",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1701",
+      "name": "Ben Smyth",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "dbe11531-ce72-5414-927a-2d8125a32e54",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1603",
+      "name": "Oran Collins",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "8b71c326-8a20-55a8-87f9-f8add0c2c1b8",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1547",
+      "name": "Siofra Buckley",
+      "club": "KYC / RCYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "b1a1d682-f693-5c13-aac8-42886fd8c03c",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1582",
+      "name": "Max O'Sullivan",
+      "club": "MBSC / RCYC",
+      "gender": "M",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "792f5c6a-4b7a-53c4-878e-1f28ff605a66",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1689",
+      "name": "Daniel Clarke",
+      "club": "SDC / HYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "a011b867-c658-55ab-8ab4-c206f955c96b",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1620",
+      "name": "Sophia Jeffares",
+      "club": "HYC / SDC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "0dec73b2-e4c1-5cd8-bc60-2afd5b33ff46",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1670",
+      "name": "Zoe OHare",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "e5bee7d1-ea6a-55ef-8b3f-b621f1ea0a43",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1687",
+      "name": "Ollie Ryan",
+      "club": "RSGYC / HYC / MYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "0b516167-e447-5470-a8a8-147d262687bc",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1588",
+      "name": "Lucille mullett",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "90606d18-f979-5bb9-9348-97d7ab269092",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1492",
+      "name": "Christine Mahony",
+      "club": "HYC",
+      "gender": "F",
+      "age": 15,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "db6cd013-bc42-54ea-a67f-bbaee1cfb219",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1640",
+      "name": "Catherine Walsh",
+      "club": "NYC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "f7b5e4ce-b48c-5b29-8495-a785e5cce9bd",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1606",
+      "name": "Alex Coad",
+      "club": "WHSC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "0f5a893a-d9c6-5ba1-8e98-939d6703fb4b",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "688",
+      "name": "Sadhbh Smith",
+      "club": "GBSC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "68fbb1c2-b27a-552c-a5d6-0fece590f144",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1610",
+      "name": "Sofia Hayes",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "16caaa99-9117-5ed0-be7a-dc9857f529eb",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1591",
+      "name": "Amelia Doyle",
+      "club": "WHSC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "1d72e99e-849c-53b0-bc7a-fd8dbaa6e131",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1667",
+      "name": "Sarah Macnamara",
+      "club": "WHSC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "d238d5a1-68e3-5ec8-a629-aa5e4baf03fa",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1089",
+      "name": "Elsie Smyth",
+      "club": "SLYC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "56baceaa-0593-549c-874b-b7f07238542d",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1619",
+      "name": "Elin Barry",
+      "club": "HYC / SDC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "3769dd58-17e0-57cb-93c4-3c250f68edf5",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1679",
+      "name": "Annabelle Goggin",
+      "club": "KYC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "dc1bf50e-699e-5eed-94d2-4fdce3b70784",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1169",
+      "name": "Tom Kingston",
+      "club": "KYC / RCYC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "675317a3-f3cb-540d-9f46-513109cb4043",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "686",
+      "name": "Steven Ryan",
+      "club": "WHSC",
+      "gender": "M",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "601f61c7-09d2-540e-8a1c-2607137d2caa",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1480",
+      "name": "Ava Statham",
+      "club": "WHSC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "816ce9fc-f28b-51c0-b780-1c3045458a50",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1549",
+      "name": "Ellen Kingston",
+      "club": "KYC",
+      "gender": "F",
+      "age": 13,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "1e1d57b6-2db9-5ff9-86f7-95d5ef4502ae",
+      "fleetIds": [
+        "d51099d7-24a9-545f-93a4-6daf8305d1c2"
+      ],
+      "sailNumber": "1645",
+      "name": "Summer Harris",
+      "club": "WHSC / RSGYC",
+      "gender": "F",
+      "age": 14,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "1d70fe38-26be-5485-81b8-6ae4425d291b",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1706",
+      "name": "Seamus Hurley",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "e0b36e60-976a-522d-b2e1-c0c8a9d33f29",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "6699",
+      "name": "William Foster",
+      "club": "WSC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "GBR",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "3413d895-84b9-52a5-b1ff-e10c99fd24f5",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1597",
+      "name": "Rory Barron",
+      "club": "HYC / SDC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "de99a8c7-04f7-5916-a6b0-1fe9950b74b8",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1617",
+      "name": "Andrew Arthurs",
+      "club": "RSGYC / LDYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "24b8901e-e270-51cd-8ef0-5e29ac39a51b",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1622",
+      "name": "James Weir",
+      "club": "WHSC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "7b4e878e-70f1-5935-bad2-114d07c9c873",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1600",
+      "name": "Leo Smyth",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "d47ca402-0df4-5999-9f5e-4f52f12cf770",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1632",
+      "name": "Rían Foy Joyce",
+      "club": "LRYC / RSGYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "eccd8ff0-244f-5506-9b6e-cf0ee29e1342",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1705",
+      "name": "Indie Crosbie",
+      "club": "RNIYC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "dae1aeb1-16dc-508f-923b-0f11b1a16805",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1629",
+      "name": "Tom Powell",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "27d2c961-0142-5090-bce7-997b0d569f41",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1634",
+      "name": "Áine Cahill",
+      "club": "HYC / SDC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "adeed930-7ef2-5627-9590-30fe0c75bc32",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1692",
+      "name": "Kate Walsh",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "95c9e722-0d31-5a79-8c19-70e48a778976",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1604",
+      "name": "Brody Hayes",
+      "club": "RCYC / MBSC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Silver"
+    },
+    {
+      "id": "f8a07889-2ff0-5342-b480-be6fdd45e367",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1682",
+      "name": "Robert Tottenham",
+      "club": "LDYC / RSGYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "143a323a-3fed-5bee-9f1e-6625a6c8b626",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1608",
+      "name": "Willow Murray",
+      "club": "SDC / HYC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "cb2baa2e-c4b0-5688-85b8-e0453c8e45c0",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1557",
+      "name": "Oliver Gundersen",
+      "club": "SLYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "0db0f7d5-6469-5a30-9f54-e7efa0f3bb63",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1697",
+      "name": "Jasper Duffy",
+      "club": "HYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "466edb76-833a-529d-8ff9-683004428c97",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1700",
+      "name": "Jack Ryan",
+      "club": "MBSC / RCYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Gold"
+    },
+    {
+      "id": "35f6eeb9-9b48-575d-ac2b-54e74bfdfcef",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1609",
+      "name": "Theo Crinion",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "6b0580f2-049e-52b9-9c4d-704f2d03e814",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1045",
+      "name": "Dan Murnane",
+      "club": "LDYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "04d2c01b-c51e-5f03-914c-b6fe36ec9c50",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1696",
+      "name": "Lily Song",
+      "club": "HYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "4a765324-8f67-5ead-b2ca-f46ae1fd153e",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1678",
+      "name": "Adelaide McAllister",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "1fab6dca-4fb9-5891-af48-614b0948c322",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1514",
+      "name": "Robin mullett",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "01df3453-255f-59b5-9b63-ced1289c5163",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1703",
+      "name": "Thomas Mellett",
+      "club": "LRYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "dca189c1-cae4-5668-b083-3e1734da7f18",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1502",
+      "name": "William Arthurs",
+      "club": "RSGYC / LDYC",
+      "gender": "M",
+      "age": 10,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "85ec1b8b-6291-5683-88a4-81796f5a8267",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1663",
+      "name": "Kate Donagh",
+      "club": "RSGYC / LDYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "10af1146-2a31-5f20-9cc3-04fda8ff6857",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1660",
+      "name": "Luke O’Connell",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "70635ce3-f4ab-552a-af98-fcc313564250",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1496",
+      "name": "Ciaran Keating",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "c6d7d104-0950-5842-b182-24aa592c6a6a",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1525",
+      "name": "Elena Foley",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "86e49e87-49ed-5c8a-ba5f-865747659ad0",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1462",
+      "name": "Will McElligott",
+      "club": "RCYC / ISC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "d56c84fd-1f9f-5cfb-83b6-567ccf6ce7b5",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1656",
+      "name": "Dan Algeo",
+      "club": "RSGYC / BSC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "ac715049-255c-5a43-ad9d-a8955fd90019",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "18597",
+      "name": "Will Butler",
+      "club": "HYC / AYC Rye",
+      "gender": "M",
+      "age": 11,
+      "nationality": "USA",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "5146d318-16dd-537f-a8a2-0b89973aa63e",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1662",
+      "name": "Denis Farrell",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "7ad8e443-7aed-5cb4-99b8-1944ce46de27",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1638",
+      "name": "Siun Barry",
+      "club": "HYC / SDC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "45d6f3d9-7299-5bce-b7a3-4ac7c29545da",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1647",
+      "name": "Freddy Hofler",
+      "club": "NYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "44144463-3253-53fe-9d6b-6ef0f36364ba",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1685",
+      "name": "Brian Coad",
+      "club": "WHSC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "5f940e96-feb7-5c14-a09d-e54d3f4ab8cd",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1391",
+      "name": "Quinn Rowan",
+      "club": "WHSC / RCYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "2ea1a8fe-d4c8-5299-92b4-8640e7a6da8a",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1642",
+      "name": "Gabrielle Walsh",
+      "club": "NYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "e279289d-9540-572d-baf1-e3c99c4cd50d",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1079",
+      "name": "John Sheridan",
+      "club": "WHSC / RCYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "e0b97a82-f17d-5ee9-9c35-42edea43b136",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1216",
+      "name": "Hannah Wilson",
+      "club": "GBSC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "89118c38-3989-5cbc-8975-111bf7e04073",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1593",
+      "name": "Jacopo Javier",
+      "club": "HYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "589ea238-c537-52b4-a38d-1d2d894d7b0a",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "945",
+      "name": "Caoimhe Duane",
+      "club": "LRYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "4f2e12c9-2a09-5aff-8eb5-08c6c2767e73",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1676",
+      "name": "Zoe Russell",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "d183ec36-df4b-5f22-b06d-32bba050a3e4",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1644",
+      "name": "David Ryan",
+      "club": "WHSC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "c3ecff7e-7dda-5d74-8654-23b9bb44e9f3",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1699",
+      "name": "Max Dinneen",
+      "club": "SSC / HYC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "37c5af1c-8236-54cb-a76d-e82f90c8d567",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1621",
+      "name": "Hugh Slattery",
+      "club": "LDYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "a793035c-609e-5ff4-b409-5dde68c7866a",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "159",
+      "name": "Dillon Rosenkowitz",
+      "club": "WHSC",
+      "gender": "M",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "9dd50329-e1d1-5aa4-9d87-2b139cd2a7e1",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1594",
+      "name": "Lauren Hoban",
+      "club": "RSGYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "035e8958-8f51-586e-b1bd-137743eba874",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1665",
+      "name": "Ray FitzGerald",
+      "club": "RSGYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "ffa83470-2ffa-5655-9e27-70fdb2a1d32e",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1583",
+      "name": "Ally O’Riordan",
+      "club": "KYC",
+      "gender": "F",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "e7df1c8e-3f7b-562c-9192-3ab40a65ece8",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "1605",
+      "name": "Nicholas Nyhan",
+      "club": "RCYC",
+      "gender": "M",
+      "age": 11,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    },
+    {
+      "id": "aa35b88a-3f83-553a-9e11-eb80d4b7f3a2",
+      "fleetIds": [
+        "adc546db-d1e9-59b3-9afd-4afcdfeaee1e"
+      ],
+      "sailNumber": "693",
+      "name": "Pippa Orton",
+      "club": "LDYC",
+      "gender": "F",
+      "age": 12,
+      "nationality": "IRL",
+      "subdivision": "Bronze"
+    }
+  ],
+  "races": [
+    {
+      "id": "e39a9028-13d2-59de-afbe-36ec4557b2a5",
+      "raceNumber": 1,
+      "date": "2026-07-18",
+      "starts": [],
+      "finishes": [
+        {
+          "id": "4201b0f7-534a-57ce-a87c-eba55bb70a74",
+          "competitorId": "0fc43b6b-9cdc-51a4-b14c-bb337a54497f",
+          "sortOrder": null,
+          "resultCode": "DSQ",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f6c90ca5-d4be-592d-8221-329aa266db7e",
+          "competitorId": "35c22101-b07c-5159-8a5a-8478588f2d95",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "37dc9d7f-c290-53aa-a633-7285b0f40341",
+          "competitorId": "a011b867-c658-55ab-8ab4-c206f955c96b",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3e1e02e2-efbe-580e-b466-eaed9851c2b9",
+          "competitorId": "0b516167-e447-5470-a8a8-147d262687bc",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c62a49de-4862-5ed6-a4cc-7b12e93165f4",
+          "competitorId": "90606d18-f979-5bb9-9348-97d7ab269092",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "30c4c186-1e78-59e0-a9b7-142927f552cc",
+          "competitorId": "f7b5e4ce-b48c-5b29-8495-a785e5cce9bd",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cd81e5b4-b610-5e9d-b5a4-6f7de63ce459",
+          "competitorId": "68fbb1c2-b27a-552c-a5d6-0fece590f144",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0c5761a4-bfdf-5312-b204-c70e4e61d0dc",
+          "competitorId": "d238d5a1-68e3-5ec8-a629-aa5e4baf03fa",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cd8a38b9-58d0-5c48-9f80-5953e44c0b3f",
+          "competitorId": "56baceaa-0593-549c-874b-b7f07238542d",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3d3cef34-4d1c-56f6-8435-4d70b15a3a6f",
+          "competitorId": "3769dd58-17e0-57cb-93c4-3c250f68edf5",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ce3d0d92-bc0b-5571-b9aa-9112247a9524",
+          "competitorId": "dc1bf50e-699e-5eed-94d2-4fdce3b70784",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3004b45b-c2fe-5eb5-bd9c-57d0c44185cd",
+          "competitorId": "675317a3-f3cb-540d-9f46-513109cb4043",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1e54fd90-8bc8-534b-80d0-0a7fe196fc4b",
+          "competitorId": "601f61c7-09d2-540e-8a1c-2607137d2caa",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e09bda2c-8634-5934-911f-c7e42954827b",
+          "competitorId": "816ce9fc-f28b-51c0-b780-1c3045458a50",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b667e9d0-6681-52af-a9b0-2453f7472b7b",
+          "competitorId": "1e1d57b6-2db9-5ff9-86f7-95d5ef4502ae",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ca1ab293-ce97-51a1-bf3d-8d3b471adc00",
+          "competitorId": "8d005477-298b-5014-b7a8-b268a194a1b9",
+          "sortOrder": 1,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "be45235f-e8b1-5c8a-bfa8-29c986c28550",
+          "competitorId": "84a7cd2d-e28e-5d77-a5ab-761f0d816ab4",
+          "sortOrder": 2,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ede37781-7ebd-5e0b-b993-8f68002ad407",
+          "competitorId": "855f4920-ff7b-5e1e-82c7-6701943aefab",
+          "sortOrder": 3,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "500c72e9-dbc1-55fa-b36e-67c50e0639c0",
+          "competitorId": "55811e90-15c1-54f3-b869-7d5946a0602f",
+          "sortOrder": 4,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6ce2dfa3-0b96-57b3-a5a8-c32ae781f3ca",
+          "competitorId": "4dc0164d-e2c8-50cc-9428-1cedf24aed97",
+          "sortOrder": 5,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ebb37a49-2d27-518e-816e-55cc0b9832f7",
+          "competitorId": "2ea23887-7544-5f10-98b0-55fe30b3d4bc",
+          "sortOrder": 6,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ae25611e-47d0-558d-a867-2e47ac90e8e7",
+          "competitorId": "106e6556-abe9-552a-8d62-23ca63021fb9",
+          "sortOrder": 7,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "739fffc2-4aa6-535c-b8ba-68e2fc3101c8",
+          "competitorId": "9a22de86-111f-5d92-82f6-e5b71b9b54a5",
+          "sortOrder": 8,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f879dc2f-9611-5eae-a097-3755cca0d8d0",
+          "competitorId": "edf9a519-c6f9-5cec-aed1-72a56d3485ad",
+          "sortOrder": 9,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "91ab9b44-def6-539c-b4d1-7bee99ff5e15",
+          "competitorId": "475b1600-5ab1-5c46-b133-daad5c57e8cf",
+          "sortOrder": 10,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0f09dfb7-8a15-50bf-986d-d23d1faa4ded",
+          "competitorId": "8aec3d2f-7af5-5a37-b658-0c6108aadf44",
+          "sortOrder": 11,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "61d35e7d-a2d1-5b3f-b391-3bc3236bad73",
+          "competitorId": "a5ee6aec-7cf3-5835-b9f1-b52fb63fab43",
+          "sortOrder": 12,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "10ed0807-75ec-58e0-a583-884bc2bd8097",
+          "competitorId": "c20a5293-66d2-5fe3-a7bb-3199ba1c928b",
+          "sortOrder": 13,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bfa357c1-7119-57f1-8a90-bc9bb9594337",
+          "competitorId": "b1a1d682-f693-5c13-aac8-42886fd8c03c",
+          "sortOrder": 14,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bcc214b2-5bc8-5bbe-86e7-79448514c63a",
+          "competitorId": "badbe431-cd81-556e-afed-729523a83f68",
+          "sortOrder": 15,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bfbbaa73-f3ef-5c8e-8e90-8ce47cb6d91f",
+          "competitorId": "8b71c326-8a20-55a8-87f9-f8add0c2c1b8",
+          "sortOrder": 16,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e9e4839e-460d-5757-ae1f-8bb5780b7b6e",
+          "competitorId": "e5bee7d1-ea6a-55ef-8b3f-b621f1ea0a43",
+          "sortOrder": 17,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "80fa326a-96fe-5910-a9b1-e1bd034d2bf6",
+          "competitorId": "936614cb-0660-5c68-9b2d-80d0f64dec58",
+          "sortOrder": 18,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7bc5ad5b-0b06-57b0-bf14-a6c9c45bf7f1",
+          "competitorId": "792f5c6a-4b7a-53c4-878e-1f28ff605a66",
+          "sortOrder": 19,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4dcb5233-cbcb-50f4-8f4b-36d3532c9edc",
+          "competitorId": "9027406b-d71c-540d-9a6d-d6aacb74b8f5",
+          "sortOrder": 20,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "effac7b4-6a40-5227-961e-791e5e5b58e2",
+          "competitorId": "30d60307-1b0e-58e6-b510-bb34b95384fc",
+          "sortOrder": 21,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "24faaeb0-09dc-5041-b545-932f3ca190d8",
+          "competitorId": "0dec73b2-e4c1-5cd8-bc60-2afd5b33ff46",
+          "sortOrder": 22,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ec537b52-61e2-534b-8ccd-5d1f00f99df0",
+          "competitorId": "a258f10f-6e9c-573d-9be9-63a9c96f7395",
+          "sortOrder": 23,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2770f3b0-da6b-5144-b191-c7f7eb8e4c6a",
+          "competitorId": "504a73e9-6b1e-54db-a11e-941d9c66ca84",
+          "sortOrder": 24,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4f35a1dc-fd33-55c8-84b5-f96fe097496f",
+          "competitorId": "9b4cb2e7-e193-5c71-afe5-465066e84441",
+          "sortOrder": 25,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9728883e-e631-573f-83a1-fcb65be26002",
+          "competitorId": "0f5a893a-d9c6-5ba1-8e98-939d6703fb4b",
+          "sortOrder": 26,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3c24f575-9f84-57ec-974d-e5a070d89802",
+          "competitorId": "db6cd013-bc42-54ea-a67f-bbaee1cfb219",
+          "sortOrder": 27,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d4b6da6b-633b-546a-a4c2-40ac8c3014ba",
+          "competitorId": "0e082dc7-0930-5baf-8b77-d5d3450c96ba",
+          "sortOrder": 28,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "098a99a2-086b-54ca-9bcb-b5d02a0cfc62",
+          "competitorId": "dbe11531-ce72-5414-927a-2d8125a32e54",
+          "sortOrder": 29,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "be8dd4ac-b9fe-539e-9741-3ecb2c521a93",
+          "competitorId": "16caaa99-9117-5ed0-be7a-dc9857f529eb",
+          "sortOrder": 30,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ef2d4405-5c55-5950-b2fd-f82a23ef531d",
+          "competitorId": "1d72e99e-849c-53b0-bc7a-fd8dbaa6e131",
+          "sortOrder": 31,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6b5d0016-9214-5c3c-b4f9-e8c52f7f8a8b",
+          "competitorId": "dae1aeb1-16dc-508f-923b-0f11b1a16805",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "072eb799-aca8-5586-9996-15dbfb0434f6",
+          "competitorId": "f8a07889-2ff0-5342-b480-be6fdd45e367",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9a2202d2-3687-5f40-8340-d4f7a5d5dbe4",
+          "competitorId": "04d2c01b-c51e-5f03-914c-b6fe36ec9c50",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4de1e580-5019-5f27-b345-06ef275dda69",
+          "competitorId": "1fab6dca-4fb9-5891-af48-614b0948c322",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ac51bd8a-e3ff-5a63-9bee-acf76d7d3176",
+          "competitorId": "dca189c1-cae4-5668-b083-3e1734da7f18",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "de5edfcd-5a1f-54a1-bf79-350b8358069b",
+          "competitorId": "85ec1b8b-6291-5683-88a4-81796f5a8267",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7ccf2ea4-1859-5fb1-bdc4-d5dc5010585a",
+          "competitorId": "70635ce3-f4ab-552a-af98-fcc313564250",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "709f24e8-9acf-5b0d-9049-7d4e9d62a7eb",
+          "competitorId": "ac715049-255c-5a43-ad9d-a8955fd90019",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d29c3a1d-59f6-5363-b8ad-07f8950e959a",
+          "competitorId": "45d6f3d9-7299-5bce-b7a3-4ac7c29545da",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6e66802b-8d86-56b3-88d7-ee3a5d6eb866",
+          "competitorId": "44144463-3253-53fe-9d6b-6ef0f36364ba",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d2bf42eb-5440-5cef-83bd-98ec8c2ae4b8",
+          "competitorId": "e0b97a82-f17d-5ee9-9c35-42edea43b136",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "de880531-8170-56d0-8563-870c03fc4d83",
+          "competitorId": "89118c38-3989-5cbc-8975-111bf7e04073",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "583eff1b-6751-5721-8a28-55d00b96fc73",
+          "competitorId": "d183ec36-df4b-5f22-b06d-32bba050a3e4",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "523013c1-c34b-5bf1-aed4-452def60bfb0",
+          "competitorId": "c3ecff7e-7dda-5d74-8654-23b9bb44e9f3",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7d57ea97-164e-5f5e-af88-55240e48f51d",
+          "competitorId": "37c5af1c-8236-54cb-a76d-e82f90c8d567",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "73531f16-d747-5bf9-94cc-e26ae36c32c4",
+          "competitorId": "a793035c-609e-5ff4-b409-5dde68c7866a",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fa682f20-afe6-5978-b532-7710d1f35b72",
+          "competitorId": "9dd50329-e1d1-5aa4-9d87-2b139cd2a7e1",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9e1054d0-acdb-50b3-8a44-d4a39fcaf798",
+          "competitorId": "ffa83470-2ffa-5655-9e27-70fdb2a1d32e",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "39dfdc6a-1a80-55a6-9447-a32d1854a49e",
+          "competitorId": "e7df1c8e-3f7b-562c-9192-3ab40a65ece8",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6e03d206-e037-555d-bf1c-f5f012771ad5",
+          "competitorId": "aa35b88a-3f83-553a-9e11-eb80d4b7f3a2",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "68ffd8c3-e04f-5e33-b742-bbc095543092",
+          "competitorId": "d47ca402-0df4-5999-9f5e-4f52f12cf770",
+          "sortOrder": 10001,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b4d84e24-6804-5a18-9a63-1e994f38ebbc",
+          "competitorId": "e0b36e60-976a-522d-b2e1-c0c8a9d33f29",
+          "sortOrder": 10002,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9880c763-2fc0-51e9-b1e9-d8c389c8fef5",
+          "competitorId": "3413d895-84b9-52a5-b1ff-e10c99fd24f5",
+          "sortOrder": 10003,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "07fa3164-51a3-54a3-92c2-911422e25ba8",
+          "competitorId": "eccd8ff0-244f-5506-9b6e-cf0ee29e1342",
+          "sortOrder": 10004,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "36eeb8f6-3633-5c19-9e4f-66d36d2013c0",
+          "competitorId": "de99a8c7-04f7-5916-a6b0-1fe9950b74b8",
+          "sortOrder": 10005,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0f6089a0-67da-57c1-b5bb-33727e201e5b",
+          "competitorId": "143a323a-3fed-5bee-9f1e-6625a6c8b626",
+          "sortOrder": 10006,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9178e2d7-218b-58cc-9695-76b56d4544d6",
+          "competitorId": "1d70fe38-26be-5485-81b8-6ae4425d291b",
+          "sortOrder": 10007,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4bae4f0b-edfc-5a12-9ef2-8411d21823f0",
+          "competitorId": "adeed930-7ef2-5627-9590-30fe0c75bc32",
+          "sortOrder": 10008,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "26694f02-120b-51d3-86b0-b90d40735616",
+          "competitorId": "466edb76-833a-529d-8ff9-683004428c97",
+          "sortOrder": 10009,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "902ef4fa-c7a9-505c-af9a-579be067d34a",
+          "competitorId": "7b4e878e-70f1-5935-bad2-114d07c9c873",
+          "sortOrder": 10010,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "99210ba7-7652-51b4-b134-6abcb7ad1e39",
+          "competitorId": "4a765324-8f67-5ead-b2ca-f46ae1fd153e",
+          "sortOrder": 10011,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "353a2426-81ab-59ee-98dd-b08c399c0ebe",
+          "competitorId": "7ad8e443-7aed-5cb4-99b8-1944ce46de27",
+          "sortOrder": 10012,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "acf4e6ef-ad6a-5f97-b481-459cfa876a58",
+          "competitorId": "0db0f7d5-6469-5a30-9f54-e7efa0f3bb63",
+          "sortOrder": 10013,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "74ae3822-11b8-5ac4-b45f-fe4f0f8ede8b",
+          "competitorId": "10af1146-2a31-5f20-9cc3-04fda8ff6857",
+          "sortOrder": 10014,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3660c063-954e-5744-8ee3-7e4d912d5423",
+          "competitorId": "24b8901e-e270-51cd-8ef0-5e29ac39a51b",
+          "sortOrder": 10015,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "00ca1333-761c-5818-9d5d-c4b50a4d8c59",
+          "competitorId": "95c9e722-0d31-5a79-8c19-70e48a778976",
+          "sortOrder": 10016,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ad1ee110-8d02-55dd-8bd3-a9509732493c",
+          "competitorId": "27d2c961-0142-5090-bce7-997b0d569f41",
+          "sortOrder": 10017,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f166edc4-c65c-5c8e-9021-fdffa75b2767",
+          "competitorId": "c6d7d104-0950-5842-b182-24aa592c6a6a",
+          "sortOrder": 10018,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "04c2092e-2835-54be-b267-a79fbc874032",
+          "competitorId": "d56c84fd-1f9f-5cfb-83b6-567ccf6ce7b5",
+          "sortOrder": 10019,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "149e3861-c369-5841-9a40-a8e93345c666",
+          "competitorId": "6b0580f2-049e-52b9-9c4d-704f2d03e814",
+          "sortOrder": 10020,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bb636e36-33b1-5436-ac23-455251b95a1a",
+          "competitorId": "35f6eeb9-9b48-575d-ac2b-54e74bfdfcef",
+          "sortOrder": 10021,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "640416ed-3abf-5ad6-a602-169295329082",
+          "competitorId": "5f940e96-feb7-5c14-a09d-e54d3f4ab8cd",
+          "sortOrder": 10022,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "47595ddd-4cd3-5bb5-8ada-6016b673fa56",
+          "competitorId": "589ea238-c537-52b4-a38d-1d2d894d7b0a",
+          "sortOrder": 10023,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6c496b49-cda6-5613-999c-8283c8a802a7",
+          "competitorId": "cb2baa2e-c4b0-5688-85b8-e0453c8e45c0",
+          "sortOrder": 10024,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "98920e55-c4d5-54aa-b2bc-3eda6b7a7c68",
+          "competitorId": "035e8958-8f51-586e-b1bd-137743eba874",
+          "sortOrder": 10025,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c278d3f0-ad78-5b9c-8a71-2fdbc8328017",
+          "competitorId": "86e49e87-49ed-5c8a-ba5f-865747659ad0",
+          "sortOrder": 10026,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3e038e79-10ca-5b16-933e-10db02daa455",
+          "competitorId": "2ea1a8fe-d4c8-5299-92b4-8640e7a6da8a",
+          "sortOrder": 10027,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a65a6b7f-4478-525a-a126-162f776d75e5",
+          "competitorId": "e279289d-9540-572d-baf1-e3c99c4cd50d",
+          "sortOrder": 10028,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8a1e7621-cf0e-56c1-9a3e-8b68acbc700c",
+          "competitorId": "01df3453-255f-59b5-9b63-ced1289c5163",
+          "sortOrder": 10029,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "037ffcb8-b7a8-5396-9d3a-ac46478e14c1",
+          "competitorId": "4f2e12c9-2a09-5aff-8eb5-08c6c2767e73",
+          "sortOrder": 10030,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9da81c11-fd4c-56ac-b299-2c6edfa3ae93",
+          "competitorId": "5146d318-16dd-537f-a8a2-0b89973aa63e",
+          "sortOrder": 10031,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        }
+      ]
+    },
+    {
+      "id": "de7dd29d-9108-57e8-af53-e4ac6b5bd98f",
+      "raceNumber": 2,
+      "date": "2026-07-18",
+      "starts": [],
+      "finishes": [
+        {
+          "id": "6ab6586b-c4a8-56fd-976c-4825b978e8b1",
+          "competitorId": "504a73e9-6b1e-54db-a11e-941d9c66ca84",
+          "sortOrder": null,
+          "resultCode": "BFD",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7e15a602-e25e-5907-88f2-bc4691246151",
+          "competitorId": "dc1bf50e-699e-5eed-94d2-4fdce3b70784",
+          "sortOrder": null,
+          "resultCode": "BFD",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "00f7d8bf-6189-5463-a649-1d505c68e301",
+          "competitorId": "601f61c7-09d2-540e-8a1c-2607137d2caa",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9de04cf4-0407-5adb-bb90-e9acc6bbc941",
+          "competitorId": "816ce9fc-f28b-51c0-b780-1c3045458a50",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "875e8838-0b72-5e6d-9588-babf968137f0",
+          "competitorId": "1e1d57b6-2db9-5ff9-86f7-95d5ef4502ae",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4814351d-8ecd-52c1-aa4d-e3d8b16d2300",
+          "competitorId": "855f4920-ff7b-5e1e-82c7-6701943aefab",
+          "sortOrder": 1,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "39f4b3c2-6379-5073-a92c-cf480e1fa4b8",
+          "competitorId": "edf9a519-c6f9-5cec-aed1-72a56d3485ad",
+          "sortOrder": 2,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cd847b6e-808c-509b-8c17-33b0436f7ac9",
+          "competitorId": "106e6556-abe9-552a-8d62-23ca63021fb9",
+          "sortOrder": 3,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4bd5c455-92b2-521a-9f9e-59bd38ba24c0",
+          "competitorId": "badbe431-cd81-556e-afed-729523a83f68",
+          "sortOrder": 4,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e1e89204-0751-5e87-bff6-7e757e60ade3",
+          "competitorId": "84a7cd2d-e28e-5d77-a5ab-761f0d816ab4",
+          "sortOrder": 5,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "66acae84-1bc5-5516-aacb-ed834591fa6e",
+          "competitorId": "2ea23887-7544-5f10-98b0-55fe30b3d4bc",
+          "sortOrder": 6,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c69fcfc9-fe0e-5e44-a1a4-2248b26a2a4b",
+          "competitorId": "9a22de86-111f-5d92-82f6-e5b71b9b54a5",
+          "sortOrder": 7,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "815b1c96-f248-540c-a3ea-76b040947b76",
+          "competitorId": "8d005477-298b-5014-b7a8-b268a194a1b9",
+          "sortOrder": 8,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b50d6b02-2e3c-5725-b49e-0811cf9cf741",
+          "competitorId": "b1a1d682-f693-5c13-aac8-42886fd8c03c",
+          "sortOrder": 9,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "15e543f6-0172-5239-bb1a-2c8e6b3b6ef4",
+          "competitorId": "475b1600-5ab1-5c46-b133-daad5c57e8cf",
+          "sortOrder": 10,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "77afa00a-550e-5cfb-a439-f6869400ba6e",
+          "competitorId": "55811e90-15c1-54f3-b869-7d5946a0602f",
+          "sortOrder": 11,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2a0377f3-e980-53b1-ab3c-db1cfc567519",
+          "competitorId": "30d60307-1b0e-58e6-b510-bb34b95384fc",
+          "sortOrder": 12,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "97b8fd2a-4b23-50d3-ae83-8d97f00bd4b0",
+          "competitorId": "a5ee6aec-7cf3-5835-b9f1-b52fb63fab43",
+          "sortOrder": 13,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "13ee56e0-156a-5eeb-99a4-7066d80c4e52",
+          "competitorId": "9b4cb2e7-e193-5c71-afe5-465066e84441",
+          "sortOrder": 14,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "12131b83-d87d-55c5-b0c8-bce5d7c9a1b4",
+          "competitorId": "9027406b-d71c-540d-9a6d-d6aacb74b8f5",
+          "sortOrder": 15,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "02c273cc-e611-5bf8-a8c0-92d60f00804e",
+          "competitorId": "0e082dc7-0930-5baf-8b77-d5d3450c96ba",
+          "sortOrder": 16,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7652f080-7e8f-529a-acb1-57477d1df6b5",
+          "competitorId": "936614cb-0660-5c68-9b2d-80d0f64dec58",
+          "sortOrder": 17,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0b214bcf-277f-5e99-9b35-d50844380017",
+          "competitorId": "8aec3d2f-7af5-5a37-b658-0c6108aadf44",
+          "sortOrder": 18,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "33a36dd4-d650-51d3-bbae-a1fcf8e613ce",
+          "competitorId": "0fc43b6b-9cdc-51a4-b14c-bb337a54497f",
+          "sortOrder": 19,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0ec7033a-bb55-50ce-b53e-71a48978c5fe",
+          "competitorId": "dbe11531-ce72-5414-927a-2d8125a32e54",
+          "sortOrder": 20,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e3aa7933-726c-5f95-b4cd-26b2ffab0642",
+          "competitorId": "a258f10f-6e9c-573d-9be9-63a9c96f7395",
+          "sortOrder": 21,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f360a53e-6b57-5c35-a3ee-d3e1a22edb2a",
+          "competitorId": "c20a5293-66d2-5fe3-a7bb-3199ba1c928b",
+          "sortOrder": 22,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "07db1390-f93d-57e9-92d8-a52839c7a42c",
+          "competitorId": "a011b867-c658-55ab-8ab4-c206f955c96b",
+          "sortOrder": 23,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b991733f-5944-51b7-9568-b83328150bf1",
+          "competitorId": "35c22101-b07c-5159-8a5a-8478588f2d95",
+          "sortOrder": 24,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "65100db0-937d-5968-a4b1-791c056222cf",
+          "competitorId": "4dc0164d-e2c8-50cc-9428-1cedf24aed97",
+          "sortOrder": 25,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4f8d9e3b-57ec-5ce8-9000-85c45d642ddb",
+          "competitorId": "e5bee7d1-ea6a-55ef-8b3f-b621f1ea0a43",
+          "sortOrder": 26,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "933da380-635f-54f6-86b1-c8d6875204d3",
+          "competitorId": "0b516167-e447-5470-a8a8-147d262687bc",
+          "sortOrder": 27,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a888be4a-3eeb-5ecb-8425-d9c00cec665e",
+          "competitorId": "792f5c6a-4b7a-53c4-878e-1f28ff605a66",
+          "sortOrder": 28,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d9cbddb0-c4b4-581c-b5d9-7ae9f8c6784b",
+          "competitorId": "0dec73b2-e4c1-5cd8-bc60-2afd5b33ff46",
+          "sortOrder": 29,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9dec306b-091f-5baf-8cd8-5d843400fce6",
+          "competitorId": "90606d18-f979-5bb9-9348-97d7ab269092",
+          "sortOrder": 30,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "60ad942b-a6d8-58d8-8582-5a47d7e1f619",
+          "competitorId": "56baceaa-0593-549c-874b-b7f07238542d",
+          "sortOrder": 31,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5a5947d2-14c6-50d4-8410-1f79fb692690",
+          "competitorId": "0f5a893a-d9c6-5ba1-8e98-939d6703fb4b",
+          "sortOrder": 32,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c9605c69-60a7-5d0a-b781-d7ac51003103",
+          "competitorId": "8b71c326-8a20-55a8-87f9-f8add0c2c1b8",
+          "sortOrder": 33,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ed10434f-b286-5a92-b61c-b45cb03da044",
+          "competitorId": "68fbb1c2-b27a-552c-a5d6-0fece590f144",
+          "sortOrder": 34,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "eea0dbc8-21c7-54b5-989d-85607ccbd594",
+          "competitorId": "db6cd013-bc42-54ea-a67f-bbaee1cfb219",
+          "sortOrder": 35,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "55890537-cc98-5b8f-9c98-a5dd296aed31",
+          "competitorId": "1d72e99e-849c-53b0-bc7a-fd8dbaa6e131",
+          "sortOrder": 36,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c5bb23b5-ac08-5ac8-9a74-ea59e68a2613",
+          "competitorId": "3769dd58-17e0-57cb-93c4-3c250f68edf5",
+          "sortOrder": 37,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "19f6b725-65ce-59c3-992d-364095d15d95",
+          "competitorId": "16caaa99-9117-5ed0-be7a-dc9857f529eb",
+          "sortOrder": 38,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ee92bb5f-fa3e-504a-b79d-fff5ccba6770",
+          "competitorId": "d238d5a1-68e3-5ec8-a629-aa5e4baf03fa",
+          "sortOrder": 39,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0c8ba4fe-df5b-5b34-a041-13fa85d7281b",
+          "competitorId": "f7b5e4ce-b48c-5b29-8495-a785e5cce9bd",
+          "sortOrder": 40,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4fe15cb6-1ff0-55e9-8941-ab055780fffe",
+          "competitorId": "675317a3-f3cb-540d-9f46-513109cb4043",
+          "sortOrder": 41,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ffa44358-0570-5754-a93a-9241ff4823d8",
+          "competitorId": "cb2baa2e-c4b0-5688-85b8-e0453c8e45c0",
+          "sortOrder": null,
+          "resultCode": "OCS",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0592b044-5c37-553c-b2e8-ae1cf824cf0f",
+          "competitorId": "466edb76-833a-529d-8ff9-683004428c97",
+          "sortOrder": null,
+          "resultCode": "OCS",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "93937505-7a71-5710-b550-45bcb0ffe686",
+          "competitorId": "589ea238-c537-52b4-a38d-1d2d894d7b0a",
+          "sortOrder": null,
+          "resultCode": "OCS",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9cd5fe69-a75e-5090-b76d-e4146b741680",
+          "competitorId": "c3ecff7e-7dda-5d74-8654-23b9bb44e9f3",
+          "sortOrder": null,
+          "resultCode": "OCS",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d69d42e8-08e7-5796-a79d-283cd51dac4c",
+          "competitorId": "37c5af1c-8236-54cb-a76d-e82f90c8d567",
+          "sortOrder": null,
+          "resultCode": "OCS",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3714590a-aba5-50ed-93f9-0be429dac286",
+          "competitorId": "035e8958-8f51-586e-b1bd-137743eba874",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ca83442c-9fca-58bb-a4c3-927d9ba9516e",
+          "competitorId": "e7df1c8e-3f7b-562c-9192-3ab40a65ece8",
+          "sortOrder": null,
+          "resultCode": "OCS",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "631c8014-a764-5be7-ba46-aa9c397efa89",
+          "competitorId": "aa35b88a-3f83-553a-9e11-eb80d4b7f3a2",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3d9f603b-8937-5f77-ab23-69ad8cb0f5b4",
+          "competitorId": "27d2c961-0142-5090-bce7-997b0d569f41",
+          "sortOrder": 10001,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6072d559-8d01-5a33-aa5a-97cf30133d85",
+          "competitorId": "e0b36e60-976a-522d-b2e1-c0c8a9d33f29",
+          "sortOrder": 10002,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ccc172c5-258a-5817-9aab-3518a421b4c9",
+          "competitorId": "3413d895-84b9-52a5-b1ff-e10c99fd24f5",
+          "sortOrder": 10003,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5a1b2ad2-db49-53ec-8a33-ac6b58a5a214",
+          "competitorId": "de99a8c7-04f7-5916-a6b0-1fe9950b74b8",
+          "sortOrder": 10004,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c72a7fc0-14f3-525a-8dac-e69f2fec21bd",
+          "competitorId": "1d70fe38-26be-5485-81b8-6ae4425d291b",
+          "sortOrder": 10005,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "626bb5e3-f216-5118-be7c-46967c960467",
+          "competitorId": "95c9e722-0d31-5a79-8c19-70e48a778976",
+          "sortOrder": 10006,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "995c40da-b65e-5cc0-9f9b-ee9e44801ce3",
+          "competitorId": "24b8901e-e270-51cd-8ef0-5e29ac39a51b",
+          "sortOrder": 10007,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "db129bf9-2eb1-5200-9a96-ccca8fa3c5ec",
+          "competitorId": "f8a07889-2ff0-5342-b480-be6fdd45e367",
+          "sortOrder": 10008,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e64d6ad7-6bed-5e7d-909b-9f0a6db21fbb",
+          "competitorId": "7b4e878e-70f1-5935-bad2-114d07c9c873",
+          "sortOrder": 10009,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "44ed8527-7e3e-5741-998d-73e810987910",
+          "competitorId": "dae1aeb1-16dc-508f-923b-0f11b1a16805",
+          "sortOrder": 10010,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e5d4626b-5eef-51e5-9f33-108dd283e261",
+          "competitorId": "eccd8ff0-244f-5506-9b6e-cf0ee29e1342",
+          "sortOrder": 10011,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "23e1e772-3539-5842-ac87-95cce38928b0",
+          "competitorId": "adeed930-7ef2-5627-9590-30fe0c75bc32",
+          "sortOrder": 10012,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c6325d00-d073-59ee-964b-339b376834f5",
+          "competitorId": "35f6eeb9-9b48-575d-ac2b-54e74bfdfcef",
+          "sortOrder": 10013,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "051547dc-db04-533e-aabf-52295394e71b",
+          "competitorId": "01df3453-255f-59b5-9b63-ced1289c5163",
+          "sortOrder": 10014,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "47d559dc-0418-5ebc-b421-acb935c87cd6",
+          "competitorId": "6b0580f2-049e-52b9-9c4d-704f2d03e814",
+          "sortOrder": 10015,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b20f2f4a-ecb3-561c-8443-5a38ce32692d",
+          "competitorId": "dca189c1-cae4-5668-b083-3e1734da7f18",
+          "sortOrder": 10016,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e1403da7-dea3-5f2d-8632-724fb3d5b25f",
+          "competitorId": "04d2c01b-c51e-5f03-914c-b6fe36ec9c50",
+          "sortOrder": 10017,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6bde2878-a183-58dd-980e-bf6779830554",
+          "competitorId": "1fab6dca-4fb9-5891-af48-614b0948c322",
+          "sortOrder": 10018,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2eb24edc-5699-5d0a-bbed-ccae70056b82",
+          "competitorId": "ac715049-255c-5a43-ad9d-a8955fd90019",
+          "sortOrder": 10019,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c05a4298-3b1f-54c7-a5d1-ddd87b9e356b",
+          "competitorId": "d47ca402-0df4-5999-9f5e-4f52f12cf770",
+          "sortOrder": 10020,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "79b28ff7-cc5d-5283-9458-9c23c65c1603",
+          "competitorId": "143a323a-3fed-5bee-9f1e-6625a6c8b626",
+          "sortOrder": 10021,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cb9c0288-fb81-5505-9f66-ed413a9caa21",
+          "competitorId": "70635ce3-f4ab-552a-af98-fcc313564250",
+          "sortOrder": 10022,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4762aa7c-f73f-5d6c-93d8-834feb4dad74",
+          "competitorId": "86e49e87-49ed-5c8a-ba5f-865747659ad0",
+          "sortOrder": 10023,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "75475904-b130-5396-942d-01f2b04ff110",
+          "competitorId": "0db0f7d5-6469-5a30-9f54-e7efa0f3bb63",
+          "sortOrder": 10024,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8ee318f8-95fb-539e-88a8-8c267eb8cbbd",
+          "competitorId": "c6d7d104-0950-5842-b182-24aa592c6a6a",
+          "sortOrder": 10025,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "296b19ad-f0e4-5c45-948d-0335ae29db9e",
+          "competitorId": "4a765324-8f67-5ead-b2ca-f46ae1fd153e",
+          "sortOrder": 10026,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8dd16f36-5e8e-5b96-904f-7da48e73854f",
+          "competitorId": "10af1146-2a31-5f20-9cc3-04fda8ff6857",
+          "sortOrder": 10027,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fea7b636-872e-5f43-a205-34deaca1d887",
+          "competitorId": "5146d318-16dd-537f-a8a2-0b89973aa63e",
+          "sortOrder": 10028,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6f59c0e4-500b-550a-8af6-7c1c76c0b11e",
+          "competitorId": "e0b97a82-f17d-5ee9-9c35-42edea43b136",
+          "sortOrder": 10029,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "46f909c2-09c0-54a9-a646-a129abbe7b06",
+          "competitorId": "d56c84fd-1f9f-5cfb-83b6-567ccf6ce7b5",
+          "sortOrder": 10030,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2feef15c-7322-5754-9ac0-17f8e83613e5",
+          "competitorId": "44144463-3253-53fe-9d6b-6ef0f36364ba",
+          "sortOrder": 10031,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "33c235be-9846-59e0-9586-6beac4d499bf",
+          "competitorId": "7ad8e443-7aed-5cb4-99b8-1944ce46de27",
+          "sortOrder": 10032,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1ed896ec-a2c5-5f35-ba58-075b9816070d",
+          "competitorId": "85ec1b8b-6291-5683-88a4-81796f5a8267",
+          "sortOrder": 10033,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5c551559-3094-5b27-97b8-2d0951ce517c",
+          "competitorId": "e279289d-9540-572d-baf1-e3c99c4cd50d",
+          "sortOrder": 10034,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "be147f8d-247a-5d99-b186-7d3fcf81f1e9",
+          "competitorId": "89118c38-3989-5cbc-8975-111bf7e04073",
+          "sortOrder": 10035,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d2185f24-6e96-5a8a-8fb6-23f05e608e3d",
+          "competitorId": "2ea1a8fe-d4c8-5299-92b4-8640e7a6da8a",
+          "sortOrder": 10036,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1e6173f9-dc77-516f-b077-873ec0ab4725",
+          "competitorId": "45d6f3d9-7299-5bce-b7a3-4ac7c29545da",
+          "sortOrder": 10037,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f45db97d-a64d-5afc-b868-23b82da745fb",
+          "competitorId": "5f940e96-feb7-5c14-a09d-e54d3f4ab8cd",
+          "sortOrder": 10038,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b84326b3-64d3-5f28-af09-f4762db98daf",
+          "competitorId": "a793035c-609e-5ff4-b409-5dde68c7866a",
+          "sortOrder": 10039,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fd3b0984-0bc5-54b1-be82-1546400ebd03",
+          "competitorId": "9dd50329-e1d1-5aa4-9d87-2b139cd2a7e1",
+          "sortOrder": 10040,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ad810fe3-86f2-5a90-b2c7-e209ef2112be",
+          "competitorId": "d183ec36-df4b-5f22-b06d-32bba050a3e4",
+          "sortOrder": 10041,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d305f0ff-8001-5d1c-b4b5-2a6811ceed51",
+          "competitorId": "4f2e12c9-2a09-5aff-8eb5-08c6c2767e73",
+          "sortOrder": 10042,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e9be5db0-94a9-5209-a1b4-4e9ac44db483",
+          "competitorId": "ffa83470-2ffa-5655-9e27-70fdb2a1d32e",
+          "sortOrder": 10043,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        }
+      ]
+    },
+    {
+      "id": "18c382f1-ba86-57f1-8c09-d558a27c8ab4",
+      "raceNumber": 3,
+      "date": "2026-07-19",
+      "starts": [],
+      "finishes": [
+        {
+          "id": "0afaecb1-4861-58c9-80f8-a8291100bc81",
+          "competitorId": "816ce9fc-f28b-51c0-b780-1c3045458a50",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "03c3580e-7ac3-5188-b8d9-c6263a462bed",
+          "competitorId": "1e1d57b6-2db9-5ff9-86f7-95d5ef4502ae",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "dad88f8e-2b41-5671-9a9d-442916e62c0e",
+          "competitorId": "2ea23887-7544-5f10-98b0-55fe30b3d4bc",
+          "sortOrder": 1,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "61f2b4e0-4832-5d43-b42e-4497447ca7f2",
+          "competitorId": "8d005477-298b-5014-b7a8-b268a194a1b9",
+          "sortOrder": 2,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "17d671d6-5691-5cde-8819-6527f0fe428b",
+          "competitorId": "106e6556-abe9-552a-8d62-23ca63021fb9",
+          "sortOrder": 3,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "aa945b8c-3b14-5fa2-ae70-aedaa9d6946f",
+          "competitorId": "855f4920-ff7b-5e1e-82c7-6701943aefab",
+          "sortOrder": 4,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ba889fef-38a4-5ea3-98a4-4adc9965fef8",
+          "competitorId": "edf9a519-c6f9-5cec-aed1-72a56d3485ad",
+          "sortOrder": 5,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1a4858aa-258c-58c9-ae92-6d6cbc524796",
+          "competitorId": "84a7cd2d-e28e-5d77-a5ab-761f0d816ab4",
+          "sortOrder": 6,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b9f3e1c4-49e7-5b48-a79f-11a332b135b1",
+          "competitorId": "a5ee6aec-7cf3-5835-b9f1-b52fb63fab43",
+          "sortOrder": 7,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4b76483e-4b77-5697-982e-ab660aece23d",
+          "competitorId": "9a22de86-111f-5d92-82f6-e5b71b9b54a5",
+          "sortOrder": 8,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d85dc462-95c2-5469-be39-088f2edd0657",
+          "competitorId": "badbe431-cd81-556e-afed-729523a83f68",
+          "sortOrder": 9,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "50eec5e0-9317-5864-adfb-9916e0ea0ea5",
+          "competitorId": "8aec3d2f-7af5-5a37-b658-0c6108aadf44",
+          "sortOrder": 10,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f1484e40-1b5c-59ec-b5fe-836ea720090d",
+          "competitorId": "475b1600-5ab1-5c46-b133-daad5c57e8cf",
+          "sortOrder": 11,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a1f0f73a-fd68-577b-9a61-61ca1f2c35f3",
+          "competitorId": "30d60307-1b0e-58e6-b510-bb34b95384fc",
+          "sortOrder": 12,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f13b9488-236c-5f72-ad3a-3dd53119c074",
+          "competitorId": "9b4cb2e7-e193-5c71-afe5-465066e84441",
+          "sortOrder": 13,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6df52707-6e25-5a1c-a28b-1a1b10629c8b",
+          "competitorId": "55811e90-15c1-54f3-b869-7d5946a0602f",
+          "sortOrder": 14,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1edaf986-adf2-54db-93e2-5141e888393c",
+          "competitorId": "0fc43b6b-9cdc-51a4-b14c-bb337a54497f",
+          "sortOrder": 15,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2da856e4-f062-5bb3-b4d4-58b96e335c05",
+          "competitorId": "504a73e9-6b1e-54db-a11e-941d9c66ca84",
+          "sortOrder": 16,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e2bca9c6-0a1b-53ea-bea5-8c0e65c9f5d9",
+          "competitorId": "c20a5293-66d2-5fe3-a7bb-3199ba1c928b",
+          "sortOrder": 17,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "918c4b41-7eb3-5433-9189-8cc080258c7e",
+          "competitorId": "35c22101-b07c-5159-8a5a-8478588f2d95",
+          "sortOrder": 18,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "96b421e1-6706-5525-a660-e331c3c5e320",
+          "competitorId": "9027406b-d71c-540d-9a6d-d6aacb74b8f5",
+          "sortOrder": 19,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1ef02f95-0b28-57e1-8535-c9687bd22dd2",
+          "competitorId": "e5bee7d1-ea6a-55ef-8b3f-b621f1ea0a43",
+          "sortOrder": 20,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "08ed2e51-8893-52ad-bdeb-2b9d7abd3acb",
+          "competitorId": "4dc0164d-e2c8-50cc-9428-1cedf24aed97",
+          "sortOrder": 21,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d010ba84-5adb-5d76-a68c-2ba7da7fba86",
+          "competitorId": "dbe11531-ce72-5414-927a-2d8125a32e54",
+          "sortOrder": 22,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8df58995-6ef3-5a2b-8384-bfd29b70a9fa",
+          "competitorId": "a258f10f-6e9c-573d-9be9-63a9c96f7395",
+          "sortOrder": 23,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e9f2a693-c156-5851-b276-c6b28fd03c56",
+          "competitorId": "8b71c326-8a20-55a8-87f9-f8add0c2c1b8",
+          "sortOrder": 24,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "115532f4-a597-5d29-a9c1-f16fce199b23",
+          "competitorId": "792f5c6a-4b7a-53c4-878e-1f28ff605a66",
+          "sortOrder": 25,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8e348ac7-ec93-5709-89e6-0bf0b5f24c50",
+          "competitorId": "0e082dc7-0930-5baf-8b77-d5d3450c96ba",
+          "sortOrder": 26,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7c5b7da5-4466-5267-ad1b-68bb0e431835",
+          "competitorId": "f7b5e4ce-b48c-5b29-8495-a785e5cce9bd",
+          "sortOrder": 27,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d7ad0438-8c18-596c-8545-1a65f9855fa9",
+          "competitorId": "0b516167-e447-5470-a8a8-147d262687bc",
+          "sortOrder": 28,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6f19676b-0429-5629-b262-dc869f0966de",
+          "competitorId": "0dec73b2-e4c1-5cd8-bc60-2afd5b33ff46",
+          "sortOrder": 29,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9c7bd378-9689-5f9d-9650-8331f46fa04d",
+          "competitorId": "db6cd013-bc42-54ea-a67f-bbaee1cfb219",
+          "sortOrder": 30,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8aa8e336-226d-50e5-995e-03e20656319e",
+          "competitorId": "90606d18-f979-5bb9-9348-97d7ab269092",
+          "sortOrder": 31,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e714e3f5-e2bd-5a15-9211-583cd6f94362",
+          "competitorId": "1d72e99e-849c-53b0-bc7a-fd8dbaa6e131",
+          "sortOrder": 32,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9b3a2552-4a3c-5bd2-8947-1c0e687dbbf9",
+          "competitorId": "936614cb-0660-5c68-9b2d-80d0f64dec58",
+          "sortOrder": 33,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "94ba8f92-11db-5af9-946f-2d950e7c95b2",
+          "competitorId": "16caaa99-9117-5ed0-be7a-dc9857f529eb",
+          "sortOrder": 34,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0fabbf91-31e8-5ed3-9bbe-130688f4701b",
+          "competitorId": "0f5a893a-d9c6-5ba1-8e98-939d6703fb4b",
+          "sortOrder": 35,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c97d8be7-b648-512e-b2c0-c468c294e8a1",
+          "competitorId": "68fbb1c2-b27a-552c-a5d6-0fece590f144",
+          "sortOrder": 36,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3841e685-3400-50fa-a3ea-146309215982",
+          "competitorId": "d238d5a1-68e3-5ec8-a629-aa5e4baf03fa",
+          "sortOrder": 37,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3045f756-a78e-5a16-9758-170de830e870",
+          "competitorId": "56baceaa-0593-549c-874b-b7f07238542d",
+          "sortOrder": 38,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f7f65266-7046-5401-a0e7-9c27e87c3c12",
+          "competitorId": "b1a1d682-f693-5c13-aac8-42886fd8c03c",
+          "sortOrder": 39,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "919cfb8c-f16d-506e-9e23-5c4f65c49e54",
+          "competitorId": "dc1bf50e-699e-5eed-94d2-4fdce3b70784",
+          "sortOrder": 40,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f0894010-bba4-5814-87f0-1de9372634db",
+          "competitorId": "a011b867-c658-55ab-8ab4-c206f955c96b",
+          "sortOrder": 41,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "abd6583d-414a-5481-8af7-aa77453d1b47",
+          "competitorId": "3769dd58-17e0-57cb-93c4-3c250f68edf5",
+          "sortOrder": 42,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "59bcb1bd-01b4-57dd-a3dc-5a4de02c965c",
+          "competitorId": "601f61c7-09d2-540e-8a1c-2607137d2caa",
+          "sortOrder": 43,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "13f70b8c-5dd9-560c-a44f-7dd50ef615e8",
+          "competitorId": "675317a3-f3cb-540d-9f46-513109cb4043",
+          "sortOrder": 44,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "67b67704-1eb4-5edd-8e03-16426060ac1a",
+          "competitorId": "035e8958-8f51-586e-b1bd-137743eba874",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f51bff62-3f57-55bb-9f4f-c2009c67c1ae",
+          "competitorId": "ffa83470-2ffa-5655-9e27-70fdb2a1d32e",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e7be7e51-be9d-56c6-a83c-6b478c401704",
+          "competitorId": "e7df1c8e-3f7b-562c-9192-3ab40a65ece8",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a3986b25-d5f5-5fc7-964e-111ce61d4ff5",
+          "competitorId": "aa35b88a-3f83-553a-9e11-eb80d4b7f3a2",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "828a5c0f-537e-5ad9-a474-8e896b8bc564",
+          "competitorId": "cb2baa2e-c4b0-5688-85b8-e0453c8e45c0",
+          "sortOrder": 10001,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b8ceb4fb-fe7b-5f2c-8c42-31222b628cb9",
+          "competitorId": "1d70fe38-26be-5485-81b8-6ae4425d291b",
+          "sortOrder": 10002,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "44f13fb2-ce2c-500a-89bb-545a496e7264",
+          "competitorId": "7b4e878e-70f1-5935-bad2-114d07c9c873",
+          "sortOrder": 10003,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c1ee2f2c-53bd-59c6-99f1-3cbf8a78a4af",
+          "competitorId": "e0b36e60-976a-522d-b2e1-c0c8a9d33f29",
+          "sortOrder": 10004,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c58bcce8-6a68-5d0a-a7d7-0ccdbca60d61",
+          "competitorId": "24b8901e-e270-51cd-8ef0-5e29ac39a51b",
+          "sortOrder": 10005,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6f63fdeb-f1c4-50ab-a422-6b0a089fa229",
+          "competitorId": "dae1aeb1-16dc-508f-923b-0f11b1a16805",
+          "sortOrder": 10006,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cc574da0-671e-5699-bef8-d2941491919a",
+          "competitorId": "95c9e722-0d31-5a79-8c19-70e48a778976",
+          "sortOrder": 10007,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "701eddcb-dd31-590b-a8b8-4dfb31d96337",
+          "competitorId": "eccd8ff0-244f-5506-9b6e-cf0ee29e1342",
+          "sortOrder": 10008,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8f9763de-c250-5a2e-b2cd-cdbbcabf1876",
+          "competitorId": "de99a8c7-04f7-5916-a6b0-1fe9950b74b8",
+          "sortOrder": 10009,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8f9cac93-2dd1-59f3-b10b-b1c06ce6e84f",
+          "competitorId": "85ec1b8b-6291-5683-88a4-81796f5a8267",
+          "sortOrder": 10010,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a26376cc-9467-5732-b0d6-9a3929527abe",
+          "competitorId": "d47ca402-0df4-5999-9f5e-4f52f12cf770",
+          "sortOrder": 10011,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "76a50cdf-c646-5ff2-bd4c-2909f3b28d2f",
+          "competitorId": "466edb76-833a-529d-8ff9-683004428c97",
+          "sortOrder": 10012,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "63ea4459-0fe3-5ffc-84e6-6279e47c5381",
+          "competitorId": "adeed930-7ef2-5627-9590-30fe0c75bc32",
+          "sortOrder": 10013,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f4670eca-d555-5470-b06d-bf1fc788f2c1",
+          "competitorId": "143a323a-3fed-5bee-9f1e-6625a6c8b626",
+          "sortOrder": 10014,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f6be4a6f-cda8-5bf2-8b70-b3011302102c",
+          "competitorId": "27d2c961-0142-5090-bce7-997b0d569f41",
+          "sortOrder": 10015,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "131c25b6-7aaf-58e8-89f3-5500d9d89459",
+          "competitorId": "0db0f7d5-6469-5a30-9f54-e7efa0f3bb63",
+          "sortOrder": 10016,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "016d1758-3337-59e3-a0b2-331ed37222e2",
+          "competitorId": "c3ecff7e-7dda-5d74-8654-23b9bb44e9f3",
+          "sortOrder": 10017,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2444ddb5-fb76-5805-b15d-43f8696152d3",
+          "competitorId": "f8a07889-2ff0-5342-b480-be6fdd45e367",
+          "sortOrder": 10018,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d754b9ea-bc6e-5577-a4d7-b1f7a15af680",
+          "competitorId": "6b0580f2-049e-52b9-9c4d-704f2d03e814",
+          "sortOrder": 10019,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b5efe73f-92c0-5b9c-a785-e2c98a6d9c45",
+          "competitorId": "35f6eeb9-9b48-575d-ac2b-54e74bfdfcef",
+          "sortOrder": 10020,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "18c054cf-47a4-5664-a3d7-2adfc7807460",
+          "competitorId": "ac715049-255c-5a43-ad9d-a8955fd90019",
+          "sortOrder": 10021,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "31fddbf8-b732-570c-a8c1-529e76dbb897",
+          "competitorId": "01df3453-255f-59b5-9b63-ced1289c5163",
+          "sortOrder": 10022,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "44c4c1bf-6e50-510c-9080-8b272cc644e2",
+          "competitorId": "1fab6dca-4fb9-5891-af48-614b0948c322",
+          "sortOrder": 10023,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "843ec4f5-32a5-5acb-bfe6-2ef7d8a49b76",
+          "competitorId": "4a765324-8f67-5ead-b2ca-f46ae1fd153e",
+          "sortOrder": 10024,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e73327b4-5501-5b17-b66d-c345edb0af46",
+          "competitorId": "04d2c01b-c51e-5f03-914c-b6fe36ec9c50",
+          "sortOrder": 10025,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9b9b273d-2242-5dc8-b78a-8c37d9a1a357",
+          "competitorId": "dca189c1-cae4-5668-b083-3e1734da7f18",
+          "sortOrder": 10026,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d87d42ea-4aeb-558a-a96f-31a4197124d8",
+          "competitorId": "d56c84fd-1f9f-5cfb-83b6-567ccf6ce7b5",
+          "sortOrder": 10027,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7c1e6134-751d-5286-9ed2-6ecee12d136f",
+          "competitorId": "3413d895-84b9-52a5-b1ff-e10c99fd24f5",
+          "sortOrder": 10028,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "467a4ba9-377a-577c-ad29-b771c6c4f3ce",
+          "competitorId": "c6d7d104-0950-5842-b182-24aa592c6a6a",
+          "sortOrder": 10029,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5f826d51-80b6-5d5c-af0e-dd0502aa0d0b",
+          "competitorId": "45d6f3d9-7299-5bce-b7a3-4ac7c29545da",
+          "sortOrder": 10030,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ccb5a95c-e7a9-5d2c-a6a8-42c0aaa2092b",
+          "competitorId": "44144463-3253-53fe-9d6b-6ef0f36364ba",
+          "sortOrder": 10031,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5276ce93-af59-58f2-9415-16aad0f83277",
+          "competitorId": "10af1146-2a31-5f20-9cc3-04fda8ff6857",
+          "sortOrder": 10032,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bbae7e3e-1dc6-5bd2-90fa-14d53d8254e3",
+          "competitorId": "86e49e87-49ed-5c8a-ba5f-865747659ad0",
+          "sortOrder": 10033,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "698dceff-3a16-51cc-82cc-15f87e537290",
+          "competitorId": "2ea1a8fe-d4c8-5299-92b4-8640e7a6da8a",
+          "sortOrder": 10034,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cf6eb771-e9db-5567-bc7a-ee0b663afc5a",
+          "competitorId": "e279289d-9540-572d-baf1-e3c99c4cd50d",
+          "sortOrder": 10035,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c22274ee-21a7-5995-b74f-1c67f0fab1e3",
+          "competitorId": "70635ce3-f4ab-552a-af98-fcc313564250",
+          "sortOrder": 10036,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0f991d35-e12c-5c01-95de-8bcfedbb1105",
+          "competitorId": "5f940e96-feb7-5c14-a09d-e54d3f4ab8cd",
+          "sortOrder": 10037,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "69690bcd-1aca-5170-b84c-2ee67c9a5fed",
+          "competitorId": "5146d318-16dd-537f-a8a2-0b89973aa63e",
+          "sortOrder": 10038,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c7c40a8c-97bb-5c64-a977-d55a9f45d961",
+          "competitorId": "89118c38-3989-5cbc-8975-111bf7e04073",
+          "sortOrder": 10039,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "aea25f10-bd14-548b-b75d-3fc0dafbefe4",
+          "competitorId": "7ad8e443-7aed-5cb4-99b8-1944ce46de27",
+          "sortOrder": 10040,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0b90e674-3cf9-57ae-a60c-a799a8e43865",
+          "competitorId": "d183ec36-df4b-5f22-b06d-32bba050a3e4",
+          "sortOrder": 10041,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a6750701-d46d-5257-a8c1-11849746a9ff",
+          "competitorId": "e0b97a82-f17d-5ee9-9c35-42edea43b136",
+          "sortOrder": 10042,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "294d27f5-0098-55ca-92e4-8907c5741fb3",
+          "competitorId": "37c5af1c-8236-54cb-a76d-e82f90c8d567",
+          "sortOrder": 10043,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "23a5527a-76f3-5a3b-ac5e-df56d73e20cc",
+          "competitorId": "9dd50329-e1d1-5aa4-9d87-2b139cd2a7e1",
+          "sortOrder": 10044,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "652b863e-b8e4-572b-81bd-87b7a1e1c4c6",
+          "competitorId": "a793035c-609e-5ff4-b409-5dde68c7866a",
+          "sortOrder": 10045,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8f5779fe-90ba-5f52-812e-cb0368285bfa",
+          "competitorId": "4f2e12c9-2a09-5aff-8eb5-08c6c2767e73",
+          "sortOrder": 10046,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bba0a9ce-5f4c-5751-81e1-91d72b95d694",
+          "competitorId": "589ea238-c537-52b4-a38d-1d2d894d7b0a",
+          "sortOrder": 10047,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        }
+      ]
+    },
+    {
+      "id": "9e8625bf-d496-5029-90b0-04da54847ad7",
+      "raceNumber": 4,
+      "date": "2026-07-19",
+      "starts": [],
+      "finishes": [
+        {
+          "id": "96a641dd-f8ea-5ddb-9b92-14878fd37d4d",
+          "competitorId": "9a22de86-111f-5d92-82f6-e5b71b9b54a5",
+          "sortOrder": null,
+          "resultCode": "BFD",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "35678479-e401-585e-b1d4-644af9f4a9ee",
+          "competitorId": "9b4cb2e7-e193-5c71-afe5-465066e84441",
+          "sortOrder": null,
+          "resultCode": "BFD",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "438f0a68-55a7-5dc8-91f4-857ee6bbd654",
+          "competitorId": "c20a5293-66d2-5fe3-a7bb-3199ba1c928b",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "55cb88cc-dac9-5ab6-beb3-c037154ddbe0",
+          "competitorId": "b1a1d682-f693-5c13-aac8-42886fd8c03c",
+          "sortOrder": null,
+          "resultCode": "DNE",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b1ae4f0f-3ce0-5d3f-b8f1-57e70824d4fd",
+          "competitorId": "e5bee7d1-ea6a-55ef-8b3f-b621f1ea0a43",
+          "sortOrder": null,
+          "resultCode": "DNE",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "048820ae-1040-592d-91b8-7201246a3b17",
+          "competitorId": "601f61c7-09d2-540e-8a1c-2607137d2caa",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a65c123c-0cbf-55b5-85dd-4daba0f3901a",
+          "competitorId": "816ce9fc-f28b-51c0-b780-1c3045458a50",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cd95665b-d404-5a59-8dbf-d93285bc681c",
+          "competitorId": "1e1d57b6-2db9-5ff9-86f7-95d5ef4502ae",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "71a8c2fa-7d83-5106-b176-5dd9811b1bd6",
+          "competitorId": "855f4920-ff7b-5e1e-82c7-6701943aefab",
+          "sortOrder": 1,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "44853fe6-0593-5185-9acf-1327c820bdcd",
+          "competitorId": "8d005477-298b-5014-b7a8-b268a194a1b9",
+          "sortOrder": 2,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "873cf226-85c9-526f-8138-c45c21921074",
+          "competitorId": "2ea23887-7544-5f10-98b0-55fe30b3d4bc",
+          "sortOrder": 3,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "bdcdb1f5-77a9-5643-a973-a22035e0269e",
+          "competitorId": "edf9a519-c6f9-5cec-aed1-72a56d3485ad",
+          "sortOrder": 4,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "263af0a0-e784-5eba-98cf-57370e523fd5",
+          "competitorId": "475b1600-5ab1-5c46-b133-daad5c57e8cf",
+          "sortOrder": 5,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f9a61337-4cf0-58a2-bcb2-b74ac489a819",
+          "competitorId": "a5ee6aec-7cf3-5835-b9f1-b52fb63fab43",
+          "sortOrder": 6,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fd479709-33de-505e-aa28-febc2f717a1c",
+          "competitorId": "504a73e9-6b1e-54db-a11e-941d9c66ca84",
+          "sortOrder": 7,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6630ceae-9a18-575e-b02a-5833e623f91b",
+          "competitorId": "8aec3d2f-7af5-5a37-b658-0c6108aadf44",
+          "sortOrder": 8,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "65bb3e6c-f292-53e7-a209-abfd6f9d0d3a",
+          "competitorId": "106e6556-abe9-552a-8d62-23ca63021fb9",
+          "sortOrder": 9,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f37c0cf3-ce2b-5962-b7d5-2e6e0df96788",
+          "competitorId": "9027406b-d71c-540d-9a6d-d6aacb74b8f5",
+          "sortOrder": 10,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "eb013568-4ce9-5bbf-a066-46f6e0e362cf",
+          "competitorId": "30d60307-1b0e-58e6-b510-bb34b95384fc",
+          "sortOrder": 11,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d6b346ec-0187-5014-8a5d-95784831ddaa",
+          "competitorId": "55811e90-15c1-54f3-b869-7d5946a0602f",
+          "sortOrder": 12,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a4f067d2-d5fd-5f61-bb97-30406b1d4d57",
+          "competitorId": "a011b867-c658-55ab-8ab4-c206f955c96b",
+          "sortOrder": 13,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "297365dc-09cf-539f-afc0-19a7399f524c",
+          "competitorId": "badbe431-cd81-556e-afed-729523a83f68",
+          "sortOrder": 14,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "10ca36da-ebfe-5a55-9651-49d62783f6d0",
+          "competitorId": "a258f10f-6e9c-573d-9be9-63a9c96f7395",
+          "sortOrder": 15,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "49a949f1-90b8-5704-87b7-b4983bf48002",
+          "competitorId": "936614cb-0660-5c68-9b2d-80d0f64dec58",
+          "sortOrder": 16,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c1d32e5e-b8b9-5133-8bdb-b96105152f11",
+          "competitorId": "84a7cd2d-e28e-5d77-a5ab-761f0d816ab4",
+          "sortOrder": 17,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ae064646-2128-5b27-a2fd-8926f4aa7e54",
+          "competitorId": "0fc43b6b-9cdc-51a4-b14c-bb337a54497f",
+          "sortOrder": 18,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b7e3c9b5-14a5-58f1-91c0-0b64ba5772b3",
+          "competitorId": "4dc0164d-e2c8-50cc-9428-1cedf24aed97",
+          "sortOrder": 19,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2bf40c9d-101a-559f-8af7-854923a2a94b",
+          "competitorId": "35c22101-b07c-5159-8a5a-8478588f2d95",
+          "sortOrder": 20,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "4cf3e005-229a-53d7-892f-9dbc6e955629",
+          "competitorId": "0e082dc7-0930-5baf-8b77-d5d3450c96ba",
+          "sortOrder": 21,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "797189ef-29b2-546d-9235-67454b2697dd",
+          "competitorId": "dbe11531-ce72-5414-927a-2d8125a32e54",
+          "sortOrder": 22,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c40fd574-af60-56af-a109-94654ef3ec90",
+          "competitorId": "68fbb1c2-b27a-552c-a5d6-0fece590f144",
+          "sortOrder": 23,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7c45ff1f-ab92-505d-8307-5d243b7d681a",
+          "competitorId": "f7b5e4ce-b48c-5b29-8495-a785e5cce9bd",
+          "sortOrder": 24,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0e27c3bd-2fcb-5532-8e39-8a3e9dacbbb7",
+          "competitorId": "8b71c326-8a20-55a8-87f9-f8add0c2c1b8",
+          "sortOrder": 25,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6052fa6c-8b32-5dab-883f-b3a4092ec2c3",
+          "competitorId": "792f5c6a-4b7a-53c4-878e-1f28ff605a66",
+          "sortOrder": 26,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6234d38b-8537-5170-be44-32dee9a59e2c",
+          "competitorId": "90606d18-f979-5bb9-9348-97d7ab269092",
+          "sortOrder": 27,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a815c7d2-1539-5475-8104-2c004979d4f3",
+          "competitorId": "0dec73b2-e4c1-5cd8-bc60-2afd5b33ff46",
+          "sortOrder": 28,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "34b8b926-5861-5494-9b21-53bc07d47d6f",
+          "competitorId": "0b516167-e447-5470-a8a8-147d262687bc",
+          "sortOrder": 29,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5762e601-b1cb-50db-a133-543693faf56c",
+          "competitorId": "d238d5a1-68e3-5ec8-a629-aa5e4baf03fa",
+          "sortOrder": 30,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e94f008a-2376-5b90-ad6f-d7f72bbde5fc",
+          "competitorId": "16caaa99-9117-5ed0-be7a-dc9857f529eb",
+          "sortOrder": 31,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0ec0f35e-ef47-561f-81e7-2359dd165895",
+          "competitorId": "db6cd013-bc42-54ea-a67f-bbaee1cfb219",
+          "sortOrder": 32,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "89dcb35f-1157-5225-bf36-08da121e31bc",
+          "competitorId": "0f5a893a-d9c6-5ba1-8e98-939d6703fb4b",
+          "sortOrder": 33,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "97e7620c-4474-56ab-ac69-3179a2536eb7",
+          "competitorId": "dc1bf50e-699e-5eed-94d2-4fdce3b70784",
+          "sortOrder": 34,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9c3cc0b8-39f4-59c2-a4f8-a591b19f9a9c",
+          "competitorId": "1d72e99e-849c-53b0-bc7a-fd8dbaa6e131",
+          "sortOrder": 35,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "e488fcb2-5693-500e-8202-56b21faa7bb1",
+          "competitorId": "3769dd58-17e0-57cb-93c4-3c250f68edf5",
+          "sortOrder": 36,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b32bd2b3-003c-5bba-b90e-461f26c83f65",
+          "competitorId": "56baceaa-0593-549c-874b-b7f07238542d",
+          "sortOrder": 37,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "af2706f0-afca-5f11-98c3-a91ee9a6a0e1",
+          "competitorId": "675317a3-f3cb-540d-9f46-513109cb4043",
+          "sortOrder": 38,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "69a46b21-3769-5975-88df-9904532dded2",
+          "competitorId": "4a765324-8f67-5ead-b2ca-f46ae1fd153e",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2305b493-090f-5e0e-ab8d-d6d492f70c36",
+          "competitorId": "c3ecff7e-7dda-5d74-8654-23b9bb44e9f3",
+          "sortOrder": null,
+          "resultCode": "RET",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ee007e54-bb46-5863-931c-efbf8ada3726",
+          "competitorId": "035e8958-8f51-586e-b1bd-137743eba874",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c7c80294-a09a-51f2-9da2-d1f3d4d3849f",
+          "competitorId": "e7df1c8e-3f7b-562c-9192-3ab40a65ece8",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "90aea0b4-7c54-511f-bb48-e8b9410b75cc",
+          "competitorId": "aa35b88a-3f83-553a-9e11-eb80d4b7f3a2",
+          "sortOrder": null,
+          "resultCode": "DNC",
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "28476de8-62f0-552f-b63e-4339985fafb5",
+          "competitorId": "1d70fe38-26be-5485-81b8-6ae4425d291b",
+          "sortOrder": 10001,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7e2ae72c-4457-50ac-9ab5-adcadde7368d",
+          "competitorId": "24b8901e-e270-51cd-8ef0-5e29ac39a51b",
+          "sortOrder": 10002,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6371ef0b-c690-584f-82d6-91ff0078ce71",
+          "competitorId": "de99a8c7-04f7-5916-a6b0-1fe9950b74b8",
+          "sortOrder": 10003,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0436d58d-9c9a-53ac-a3af-96b8693c6104",
+          "competitorId": "7b4e878e-70f1-5935-bad2-114d07c9c873",
+          "sortOrder": 10004,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3c527b85-8bf5-53c2-92c1-f7e761f7be0e",
+          "competitorId": "e0b36e60-976a-522d-b2e1-c0c8a9d33f29",
+          "sortOrder": 10005,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c5c8e577-8b27-5fcc-8899-7d8cd2b802f6",
+          "competitorId": "3413d895-84b9-52a5-b1ff-e10c99fd24f5",
+          "sortOrder": 10006,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "759fccd2-8de6-5bc3-9d76-4280e908c6bf",
+          "competitorId": "f8a07889-2ff0-5342-b480-be6fdd45e367",
+          "sortOrder": 10007,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3a700adb-b2e6-5749-b37e-cd028920688c",
+          "competitorId": "adeed930-7ef2-5627-9590-30fe0c75bc32",
+          "sortOrder": 10008,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "8559bfc9-a901-52fa-9458-f6f15f60ee95",
+          "competitorId": "0db0f7d5-6469-5a30-9f54-e7efa0f3bb63",
+          "sortOrder": 10009,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "f1bf9a60-4396-578f-aad9-4363adcbc81d",
+          "competitorId": "dae1aeb1-16dc-508f-923b-0f11b1a16805",
+          "sortOrder": 10010,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "6575c278-0d98-5e4c-a6cb-b6513a745264",
+          "competitorId": "d47ca402-0df4-5999-9f5e-4f52f12cf770",
+          "sortOrder": 10011,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0c4af768-efc7-58c7-923f-9e48e072f43a",
+          "competitorId": "27d2c961-0142-5090-bce7-997b0d569f41",
+          "sortOrder": 10012,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "1dbf3fae-5847-54f5-93f6-3a46807ed644",
+          "competitorId": "cb2baa2e-c4b0-5688-85b8-e0453c8e45c0",
+          "sortOrder": 10013,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c6a65ee3-935a-58dc-9edf-5df0ee0515df",
+          "competitorId": "70635ce3-f4ab-552a-af98-fcc313564250",
+          "sortOrder": 10014,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d01e63cf-7adf-51dd-99d6-ec775fe13d02",
+          "competitorId": "eccd8ff0-244f-5506-9b6e-cf0ee29e1342",
+          "sortOrder": 10015,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "84e96334-c493-5a5e-a371-a9458bf68ff6",
+          "competitorId": "04d2c01b-c51e-5f03-914c-b6fe36ec9c50",
+          "sortOrder": 10016,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "04f1d82b-c300-525c-acd4-273d6cc05120",
+          "competitorId": "143a323a-3fed-5bee-9f1e-6625a6c8b626",
+          "sortOrder": 10017,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "685dbcb7-4b61-59b5-ab1c-3d9d13033ea1",
+          "competitorId": "466edb76-833a-529d-8ff9-683004428c97",
+          "sortOrder": 10018,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ef4d773b-5bad-5bcc-9eae-1f4cdd4f1c73",
+          "competitorId": "95c9e722-0d31-5a79-8c19-70e48a778976",
+          "sortOrder": 10019,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "593e5d9a-015d-5c51-bb6d-a2547bafd237",
+          "competitorId": "1fab6dca-4fb9-5891-af48-614b0948c322",
+          "sortOrder": 10020,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fb076f8a-f469-57d5-92b4-283d812f3198",
+          "competitorId": "dca189c1-cae4-5668-b083-3e1734da7f18",
+          "sortOrder": 10021,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a744a59f-c0f6-54b0-b97a-f8e48a22937f",
+          "competitorId": "5146d318-16dd-537f-a8a2-0b89973aa63e",
+          "sortOrder": 10022,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fd0553d1-d9af-5e6b-a274-ac4d17676665",
+          "competitorId": "86e49e87-49ed-5c8a-ba5f-865747659ad0",
+          "sortOrder": 10023,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "71c8b3fb-c39e-5821-a0a2-19858752d4f7",
+          "competitorId": "45d6f3d9-7299-5bce-b7a3-4ac7c29545da",
+          "sortOrder": 10024,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fbf5ac88-144e-5eac-884e-d32fc6bf2340",
+          "competitorId": "85ec1b8b-6291-5683-88a4-81796f5a8267",
+          "sortOrder": 10025,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "70dabf6b-1354-5d8d-8cfd-748b143d9904",
+          "competitorId": "35f6eeb9-9b48-575d-ac2b-54e74bfdfcef",
+          "sortOrder": 10026,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5d092a73-5685-535f-a769-a2e0ba53a93f",
+          "competitorId": "01df3453-255f-59b5-9b63-ced1289c5163",
+          "sortOrder": 10027,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "75b6c71b-092f-548c-909d-cdf761c53e56",
+          "competitorId": "37c5af1c-8236-54cb-a76d-e82f90c8d567",
+          "sortOrder": 10028,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "fc724b45-5e76-5dba-9aaa-edc31d3fbdeb",
+          "competitorId": "10af1146-2a31-5f20-9cc3-04fda8ff6857",
+          "sortOrder": 10029,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "cdc5fc19-735f-5562-b73f-06c93f7df32b",
+          "competitorId": "e0b97a82-f17d-5ee9-9c35-42edea43b136",
+          "sortOrder": 10030,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "b5544cb3-a8fd-5ac4-9353-65504e0deaa2",
+          "competitorId": "6b0580f2-049e-52b9-9c4d-704f2d03e814",
+          "sortOrder": 10031,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7110c65f-5b03-51f6-a2b0-9490cd6cda81",
+          "competitorId": "44144463-3253-53fe-9d6b-6ef0f36364ba",
+          "sortOrder": 10032,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "19c52ffa-142a-5bb4-b703-91fca05c762d",
+          "competitorId": "c6d7d104-0950-5842-b182-24aa592c6a6a",
+          "sortOrder": 10033,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "07dfe6b3-0d3d-50f8-a0f1-ba2f94ee50b4",
+          "competitorId": "89118c38-3989-5cbc-8975-111bf7e04073",
+          "sortOrder": 10034,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "a2b269f6-9ef2-5c87-ac61-613348fe719e",
+          "competitorId": "d56c84fd-1f9f-5cfb-83b6-567ccf6ce7b5",
+          "sortOrder": 10035,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "7bb77ad0-3108-5201-9bd6-1c3bf3c48f45",
+          "competitorId": "5f940e96-feb7-5c14-a09d-e54d3f4ab8cd",
+          "sortOrder": 10036,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "d062c8ea-a354-5e37-8a0d-e103716b7f72",
+          "competitorId": "d183ec36-df4b-5f22-b06d-32bba050a3e4",
+          "sortOrder": 10037,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "2215ebea-3b84-59cf-a03b-a6a3d12f03b8",
+          "competitorId": "7ad8e443-7aed-5cb4-99b8-1944ce46de27",
+          "sortOrder": 10038,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "14f3f637-6cbe-5f8a-b551-a38e6859f8c2",
+          "competitorId": "ac715049-255c-5a43-ad9d-a8955fd90019",
+          "sortOrder": 10039,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "05406ef1-7dfb-515e-b733-5c33ab3036f3",
+          "competitorId": "a793035c-609e-5ff4-b409-5dde68c7866a",
+          "sortOrder": 10040,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "0b921c3a-9be6-529c-8fdd-30ae2faab5ec",
+          "competitorId": "2ea1a8fe-d4c8-5299-92b4-8640e7a6da8a",
+          "sortOrder": 10041,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "c0f5ac81-f761-5ed1-9903-1267e662bd86",
+          "competitorId": "9dd50329-e1d1-5aa4-9d87-2b139cd2a7e1",
+          "sortOrder": 10042,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "9bc3b13b-c7cf-5b29-82ec-d97a7d23b6a1",
+          "competitorId": "589ea238-c537-52b4-a38d-1d2d894d7b0a",
+          "sortOrder": 10043,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "3aaeb111-4bc1-5e71-a159-8916eea54093",
+          "competitorId": "ffa83470-2ffa-5655-9e27-70fdb2a1d32e",
+          "sortOrder": 10044,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "5bf97792-31a1-5f86-b44d-f3685b571b64",
+          "competitorId": "4f2e12c9-2a09-5aff-8eb5-08c6c2767e73",
+          "sortOrder": 10045,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        },
+        {
+          "id": "ad8d5ded-0c3d-5289-83be-d229126e9a02",
+          "competitorId": "e279289d-9540-572d-baf1-e3c99c4cd50d",
+          "sortOrder": 10046,
+          "resultCode": null,
+          "startPresent": null,
+          "penaltyCode": null,
+          "penaltyOverride": null
+        }
+      ]
+    }
+  ]
+}

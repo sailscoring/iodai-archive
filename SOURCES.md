@@ -93,11 +93,51 @@ Event page: <https://iodai.com/2026-munster-championships/>
 
 ### Sprint Series
 Event page: <https://iodai.com/iodai-sprint-series-2026/>  
-- Sprint: <https://sailwave.com/results/IODAI/2026Sprint%20SeriesOverall.htm>
+- Sprint (combined Overall — structural): <https://sailwave.com/results/IODAI/2026Sprint%20SeriesOverall.htm>
+- Seniors / Juniors (filtered views of the same scoring; published display-only):
+  <https://sailwave.com/results/IODAI/2026Sprint%20SeriesOverallSM.htm>,
+  <https://sailwave.com/results/IODAI/2026Sprint%20SeriesOverallJM.htm>
+- Per-venue pages (kept in `sources/` for reference, not published):
+  `2026Sprint SeriesNYC.htm`, `…MYC.htm`, `…MBSC.htm`
 
 ### Irish Sailing Youth Nationals (Optimist)
 Event page: <https://iodai.com/2026-irish-sailing-youth-national-championships/>  
 - Optimist: <https://sailwave.com/results/IODAI/YNBYC2026.htm>
+
+### Leinsters
+Event page: <https://iodai.com/2026-leinster-championships/>  
+- Main (Senior): <https://www.sailwave.com/results/IODAI/2026LEINSTERSHYCSM.htm>
+- Main (Junior): <https://www.sailwave.com/results/IODAI/2026LEINSTERSHYCJM.htm>
+- Regatta Racing: <https://www.sailwave.com/results/IODAI/2026LeinstersHYCRR.htm>
+- Regatta Coached: <https://www.sailwave.com/results/IODAI/2026LeinstersHYCRC.htm>
+
+### Nationals
+Event page: <https://iodai.com/2026-irish-optimist-national-championships/>  
+- Main (Senior): <https://www.sailwave.com/results/IODAI/2026NationalsRCYCSM.htm>
+- Main (Junior): <https://www.sailwave.com/results/IODAI/2026NationalsRCYCJM.htm>
+- Regatta Racing: <https://www.sailwave.com/results/IODAI/2026NationalsRCYCRR.htm>
+- Regatta Coached: <https://www.sailwave.com/results/IODAI/2026NationalsRCYCRC.htm>
+
+### Connachts
+Event page: <https://iodai.com/2026-connacht-championships/>  
+- Main (Senior): <https://www.sailwave.com/results/IODAI/2026ConnachtsGBSCSM.htm>
+- Main (Junior): <https://www.sailwave.com/results/IODAI/2026ConnachtsGBSCJM.htm>
+- Regatta Racing: <https://www.sailwave.com/results/IODAI/2026ConnachtsGBSCRR.htm>
+- Regatta Coached: <https://www.sailwave.com/results/IODAI/2026ConnachtsGBSCRC.htm>
+
+### National Training Week (Halloween Regatta & Crosbie Cup)
+Event page: <https://iodai.com/ntw-2026-halloween-regatta-crosbie-cup/>  
+- Halloween Regatta (combined, built): <https://sailwave.com/results/IODAI/NTW2026LRYCHALLOWEEN.htm>
+- Regatta Racing: <https://sailwave.com/results/IODAI/NTW2026LRYCRR.htm>
+- No Regatta Coached page was linked.
+- Not built (views of the same start): Senior/Junior
+  (<https://sailwave.com/results/IODAI/NTW2026LRYCSM.htm>,
+  <https://sailwave.com/results/IODAI/NTW2026LRYCJM.htm>) and the Crosbie
+  page (<https://sailwave.com/results/IODAI/NTW2026LRYCCROSBIE.htm>) — kept in
+  `sources/2026/ntw/` for reference.
+
+All 2026 pages were (re-)fetched on 2026-11-29; the Ulsters, Munsters, Sprint
+and Youth Nationals captures were byte-identical to the copies already held.
 
 ## 2025
 
