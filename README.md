@@ -36,7 +36,7 @@ IODAI runs ~7 events a season. For each past year we want:
 | **4 regional championships** — Leinsters, Ulsters, Connachts, Munsters | 3 each: Main (Senior + Junior fleets), Regatta Racing, Regatta Coached | **primary** |
 | **National championship** | 3: Main, Regatta Racing, Regatta Coached | **primary** |
 | **National Training Week** — Halloween Regatta (Halloween Cup + Crosbie Cup, one combined start) + regatta fleets | 1–3 | low |
-| **Sprint Series** (runs from 2024) | 1: Main, Senior + Junior scored separately | low |
+| **Sprint Series** (runs from 2024) | 1: Main, as IODAI published it (combined and/or Senior + Junior pages) | low |
 | **IODAI Trials** (2015–2020; team selection, superseded by the Youth Nationals) | 1: single combined fleet | low |
 | **Irish Sailing Youth Nationals** (Optimist; not IODAI-run) | 1 | low |
 

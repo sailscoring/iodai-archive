@@ -87,10 +87,13 @@ and `pnpm`. That keeps one canonical matcher rather than a Python fork of it.
   line, so they're one series.
 - **Gold/Silver/Bronze** is a prize *subdivision* (the `subdivision` field), not a
   fleet — all of a fleet's boats are scored together regardless of division.
-- The **Sprint Series** is published scored as one combined fleet; we deliberately
-  re-score Senior and Junior separately (matching how IODAI intends it). The
-  Sprint config validates against the combined published basis — see the note in
-  `engine.validate`.
+- The **Sprint Series** is ingested exactly as IODAI published it: 2024 as one
+  combined page, 2025 as separate Senior/Junior pages, and 2026 as the combined
+  Overall table (structural) plus IODAI's Senior/Junior pages as display-only
+  slices. Those slices carry *combined* points, so a slice's order can differ from
+  a separate Senior/Junior re-score. The retired reconstruction pipeline still
+  re-scores Senior and Junior separately and validates against the combined
+  published basis (see the note in `engine.validate`); nothing published uses it.
 - **Trials** (2015–2020) were IODAI's team-selection events — ranking top sailors
   to pick the teams representing Ireland internationally. **No trials in 2021**; the
   **2020 trials were the overall Senior+Junior ranking of the Nationals**, not a
