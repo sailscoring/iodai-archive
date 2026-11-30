@@ -137,7 +137,7 @@ redress and changed the champion). See SOURCES.md per year.
 
 Every parseable season is **live in the workspace** as an as-published
 ranking (pushed by CI via `ranking.py emit-ingest`; app #309): the HTML and
-text-PDF years (2014–2019, 2022–2025) and the pre-split record — 2007
+text-PDF years (2014–2019, 2022–2026) and the pre-split record — 2007
 (Sail100), 2006 (points-only), 2005 (final order), 2004 (per-race era) —
 whose sailors are largely **ranking-only identities**
 (`ranking_identities.py`, 254 entries; their events aren't sourced). Still
@@ -150,6 +150,7 @@ hub page (the linked per-fleet files were never archived) · — no ranking held
 
 | Year | Junior | Senior | What we hold |
 |-----:|:------:|:------:|--------------|
+| 2026 | ✅ | ✅ | Sailwave provisional (Sep 24, all five events — the latest published) |
 | 2025 | ✅ | ✅ | Sailwave finals + earlier revisions |
 | 2024 | ✅ | ✅ | Sailwave finals (`-J-7`/`-S-6` revisions) |
 | 2023 | ✅ | ✅ | Sailwave finals |

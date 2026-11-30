@@ -910,6 +910,7 @@ def build_resolver(season, aliases):
     series rows (guarded by a shared name token), then normalized-name
     match (unique matches only)."""
     entries = load_all_identities()
+    by_slug = {e.slug: e for e in entries}
     by_sail = {}
     for e in entries:
         for series_slug, sail in getattr(e, 'rows', []):
@@ -932,9 +933,14 @@ def build_resolver(season, aliases):
             slugs = by_sail.get(str(sail), set())
             if len(slugs) == 1:
                 slug = next(iter(slugs))
-                owner = next(e for e in entries if e.slug == slug)
-                if _name_words(owner.name) & _name_words(name):
+                if _name_words(by_slug[slug].name) & _name_words(name):
                     return slug
+            # A sail shared within the season (siblings in one boat: 2026's
+            # 1700 is Jack Ryan's in the main fleet, Eva Ryan's in Regatta
+            # Racing) - narrow to the candidate whose name matches exactly.
+            named = {s for s in slugs if norm_name(by_slug[s].name) == n}
+            if len(named) == 1:
+                return next(iter(named))
         slugs = by_name.get(n, set())
         if len(slugs) == 1:
             return next(iter(slugs))

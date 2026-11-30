@@ -136,8 +136,19 @@ Event page: <https://iodai.com/ntw-2026-halloween-regatta-crosbie-cup/>
   page (<https://sailwave.com/results/IODAI/NTW2026LRYCCROSBIE.htm>) — kept in
   `sources/2026/ntw/` for reference.
 
-All 2026 pages were (re-)fetched on 2026-11-29; the Ulsters, Munsters, Sprint
-and Youth Nationals captures were byte-identical to the copies already held.
+### Season rankings (#7)
+Same Sailwave-series shape as 2025 (5 events, 2 discards, 3 to count) but in
+Sailwave's newer layout: Sail/Nat/Name columns, Gold/Silver/Bronze in
+Division, and the per-event tables printed after the summary. Labelled
+provisional as of 15:40 on Sep 24, 2026, which is after all five events (Connachts
+was the last). That's the latest state published:
+
+- Senior (44 sailors): <https://www.sailwave.com/results/IODAI/ProvisionalRankings2026SM.htm>
+- Junior (47 sailors): <https://www.sailwave.com/results/IODAI/ProvisionalRankings2026JM.htm>
+
+All 2026 event pages were (re-)fetched on 2026-11-29 and the rankings on
+2026-11-30; the Ulsters, Munsters, Sprint and Youth Nationals captures were
+byte-identical to the copies already held.
 
 ## 2025
 
@@ -229,6 +240,7 @@ Article → file map (WordPress era; all fetched live, none needed Wayback):
 
 | Season | Article | Files |
 |-------:|---------|-------|
+| 2026 | — (Sailwave files linked directly) | `ProvisionalRankings2026SM.htm`, `ProvisionalRankings2026JM.htm` (sailwave.com/results/IODAI/) |
 | 2025 | `provisional-ranking-2025-2026-u12-team` | `2025SNRNR.htm`, `2025JNRNR.htm` (sailwave.com/results/IODAI/) |
 | 2024 | `provisional-ranking-2024` | `2024-IODAI-RankingS-6.htm`, `2024-IODAI-RankingJ-7.htm` (iodai.com/wp-content/uploads/2014/06/) |
 | 2023 | `provisional-ranking-2023` | `2023IodaiRankingSeniors.htm`, `2023IodaiRankingJuniors.htm` (sailwave.com/results/) |
