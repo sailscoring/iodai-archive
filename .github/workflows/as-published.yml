@@ -4,7 +4,9 @@
 # and push them — with the identity manifest — to the production workspace.
 # Ingest is idempotent (unchanged documents no-op by content hash) and the
 # identity apply is manifest-pinned, so this runs on every push without
-# churn.
+# churn. The idempotency key is the document, though, so a render-only change
+# in the app doesn't re-publish; dispatch manually with `force` to re-apply
+# everything after one.
 #
 # Secrets:
 #   APP_REPO_TOKEN              read access to sailscoring/sailscoring
@@ -31,6 +33,15 @@ on:
       - 'ranking_identities.py'
       - '.github/workflows/as-published.yml'
   workflow_dispatch:
+    inputs:
+      force:
+        description: >-
+          Re-apply every document even if unchanged. Needed after an app-side
+          render change: ingest is idempotent on the document hash, so a
+          render-only change (which leaves the document identical) won't
+          otherwise re-publish the pages.
+        type: boolean
+        default: false
 
 jobs:
   ingest:
@@ -78,4 +89,4 @@ jobs:
       - name: Push to the workspace
         if: env.SAILSCORING_TOKEN != ''
         working-directory: app
-        run: pnpm cli as-published push ${{ github.workspace }}/as-published --workspace iodai
+        run: pnpm cli as-published push ${{ github.workspace }}/as-published --workspace iodai ${{ inputs.force && '--force' || '' }}
