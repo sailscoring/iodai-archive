@@ -369,6 +369,16 @@ pnpm reconcile-identities <workspace> --manifest manifest.json            # dry 
 pnpm reconcile-identities <workspace> --manifest manifest.json --apply    # write identities + links
 ```
 
+## Mirror of what's published on Sail Scoring
+
+`.github/workflows/mirror-published.yml` copies what the `iodai` workspace
+publishes on Sail Scoring into `published/` once a day: each page as stored,
+and its `.sailscoring.json` data file, laid out as below `/p/iodai/`, with a
+`manifest.json` of every publication. It leaves out the as-published series,
+whose source is already here, and keeps the files of anything later taken down.
+Nothing in `published/` is edited by hand or ingested. The app's
+`docs/design/as-published-archives.md` describes the job.
+
 ## Licensing
 
 This repository contains three kinds of material, licensed separately:
@@ -378,6 +388,8 @@ This repository contains three kinds of material, licensed separately:
   `SOURCES.md`, `IODAI Results.md`: [CC0 1.0](LICENSE-DATA) (public-domain
   dedication). These are reconstructions of published race results; results are
   facts and not themselves copyrightable.
+- **Mirrored results** — `published/`: **not covered by either license**, for
+  the same reason as the source pages.
 - **Source pages** — `sources/**`: **not covered by either license.** These are
   verbatim HTML result pages published by IODAI via Sailwave, included only for
   reproducibility (`build.py validate`). All rights remain with their owners.
